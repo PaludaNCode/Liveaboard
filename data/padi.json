@@ -1,5 +1,5 @@
 {
- "collected": "2026-11-27",
+ "collected": "2026-11-28",
  "source": "padi.com",
  "trips": {
   "all-star-ghani::Brothers Daedalus Elphinstone (Hurghada - Hurghada)": {
@@ -48204,12 +48204,12 @@
    "name": "Alsuraya",
    "operator": null,
    "sailings": {
-    "dated": 53,
-    "first": "2026-11-28",
+    "dated": 52,
+    "first": "2026-12-05",
     "in_season": 18,
     "last": "2028-09-02",
     "priced": 17,
-    "read": 53,
+    "read": 52,
     "unpriced": 2
    },
    "slug": "alsuraya",
@@ -48295,12 +48295,12 @@
    "name": "MY Anemone",
    "operator": null,
    "sailings": {
-    "dated": 92,
-    "first": "2026-11-28",
+    "dated": 91,
+    "first": "2026-12-05",
     "in_season": 17,
     "last": "2028-12-30",
     "priced": 6,
-    "read": 92,
+    "read": 91,
     "unpriced": 70
    },
    "slug": "my-anemone",
@@ -48313,12 +48313,12 @@
    "name": "M/Y Aphrodite",
    "operator": null,
    "sailings": {
-    "dated": 91,
-    "first": "2026-11-28",
+    "dated": 90,
+    "first": "2026-12-05",
     "in_season": 18,
     "last": "2028-12-30",
     "priced": 18,
-    "read": 91,
+    "read": 90,
     "unpriced": 0
    },
    "slug": "my-aphrodite",
@@ -48336,12 +48336,12 @@
    "name": "MY Ashrafi",
    "operator": null,
    "sailings": {
-    "dated": 5,
-    "first": "2026-11-28",
+    "dated": 4,
+    "first": "2026-12-05",
     "in_season": 0,
     "last": "2026-12-26",
     "priced": 0,
-    "read": 5,
+    "read": 4,
     "unpriced": 0
    },
    "slug": "my-ashrafi",
@@ -48359,12 +48359,12 @@
    "name": "MY AVO",
    "operator": null,
    "sailings": {
-    "dated": 51,
-    "first": "2026-11-28",
+    "dated": 50,
+    "first": "2026-12-05",
     "in_season": 18,
     "last": "2027-12-25",
     "priced": 15,
-    "read": 51,
+    "read": 50,
     "unpriced": 4
    },
    "slug": "my-avo",
@@ -48450,9 +48450,9 @@
    "operator": "MASTER LIVEABOARDS",
    "sailings": {
     "dated": 100,
-    "first": "2026-11-28",
+    "first": "2026-12-05",
     "in_season": 16,
-    "last": "2029-04-07",
+    "last": "2029-04-14",
     "priced": 16,
     "read": 100,
     "unpriced": 0
@@ -48473,9 +48473,9 @@
    "operator": "MASTER LIVEABOARDS",
    "sailings": {
     "dated": 100,
-    "first": "2026-11-28",
+    "first": "2026-12-05",
     "in_season": 16,
-    "last": "2029-03-17",
+    "last": "2029-03-24",
     "priced": 16,
     "read": 100,
     "unpriced": 0
@@ -48609,9 +48609,9 @@
    "operator": "DISCOVERY DIVERS",
    "sailings": {
     "dated": 100,
-    "first": "2026-11-28",
+    "first": "2026-12-05",
     "in_season": 18,
-    "last": "2028-10-21",
+    "last": "2028-10-28",
     "priced": 18,
     "read": 100,
     "unpriced": 0
@@ -48631,12 +48631,12 @@
    "name": "MY Discovery II",
    "operator": "DISCOVERY DIVERS",
    "sailings": {
-    "dated": 87,
-    "first": "2026-11-28",
+    "dated": 86,
+    "first": "2027-02-06",
     "in_season": 18,
     "last": "2028-11-25",
     "priced": 18,
-    "read": 87,
+    "read": 86,
     "unpriced": 0
    },
    "slug": "my-discovery-ii",
@@ -48654,12 +48654,12 @@
    "name": "Dune Longara",
    "operator": "DUNE",
    "sailings": {
-    "dated": 90,
-    "first": "2026-11-28",
+    "dated": 89,
+    "first": "2026-12-05",
     "in_season": 18,
     "last": "2028-12-30",
     "priced": 16,
-    "read": 90,
+    "read": 89,
     "unpriced": 3
    },
    "slug": "dune-longara",
@@ -48676,12 +48676,12 @@
    "name": "DUNE Silky",
    "operator": "DUNE",
    "sailings": {
-    "dated": 92,
-    "first": "2026-11-28",
+    "dated": 91,
+    "first": "2026-12-05",
     "in_season": 17,
     "last": "2028-12-30",
     "priced": 17,
-    "read": 92,
+    "read": 91,
     "unpriced": 4
    },
    "slug": "dune-silky",
@@ -48699,12 +48699,12 @@
    "name": "DUNE Titan",
    "operator": "DUNE",
    "sailings": {
-    "dated": 95,
-    "first": "2026-11-28",
+    "dated": 94,
+    "first": "2026-12-12",
     "in_season": 14,
     "last": "2028-12-30",
     "priced": 14,
-    "read": 95,
+    "read": 94,
     "unpriced": 0
    },
    "slug": "dune-titan",
@@ -48791,12 +48791,12 @@
    "name": "Eriny",
    "operator": "BELLA LIVEABOARDS",
    "sailings": {
-    "dated": 49,
-    "first": "2026-11-28",
+    "dated": 48,
+    "first": "2026-12-05",
     "in_season": 18,
     "last": "2030-10-05",
     "priced": 18,
-    "read": 49,
+    "read": 48,
     "unpriced": 1
    },
    "slug": "eriny",
@@ -48835,12 +48835,12 @@
    "name": "Freedom III",
    "operator": "UMBI DIVERS",
    "sailings": {
-    "dated": 5,
-    "first": "2026-11-28",
+    "dated": 4,
+    "first": "2026-12-06",
     "in_season": 0,
     "last": "2026-12-27",
     "priced": 0,
-    "read": 5,
+    "read": 4,
     "unpriced": 1
    },
    "slug": "freedom-iii",
@@ -48880,13 +48880,13 @@
    "name": "MY Galaxy",
    "operator": null,
    "sailings": {
-    "dated": 9,
-    "first": "2026-11-28",
+    "dated": 8,
+    "first": "2027-03-13",
     "in_season": 1,
     "last": "2027-10-23",
     "priced": 0,
-    "read": 9,
-    "unpriced": 7
+    "read": 8,
+    "unpriced": 6
    },
    "slug": "my-galaxy",
    "specs": {
@@ -48949,9 +48949,9 @@
    "operator": "DISCOVERY DIVERS",
    "sailings": {
     "dated": 100,
-    "first": "2026-11-28",
+    "first": "2026-12-05",
     "in_season": 18,
-    "last": "2028-10-21",
+    "last": "2028-10-28",
     "priced": 18,
     "read": 100,
     "unpriced": 0
@@ -48970,12 +48970,12 @@
    "name": "Hammerhead II",
    "operator": null,
    "sailings": {
-    "dated": 58,
-    "first": "2026-11-28",
+    "dated": 57,
+    "first": "2026-12-05",
     "in_season": 22,
     "last": "2027-12-25",
     "priced": 18,
-    "read": 58,
+    "read": 57,
     "unpriced": 10
    },
    "slug": "hammerhead-ii",
@@ -49118,12 +49118,12 @@
    "name": "MY Odyssey",
    "operator": "SEAFARI",
    "sailings": {
-    "dated": 41,
-    "first": "2026-11-28",
+    "dated": 40,
+    "first": "2026-12-05",
     "in_season": 17,
     "last": "2027-12-04",
     "priced": 17,
-    "read": 41,
+    "read": 40,
     "unpriced": 0
    },
    "slug": "my-odyssey",
@@ -49142,9 +49142,9 @@
    "operator": "AGGRESSOR",
    "sailings": {
     "dated": 100,
-    "first": "2026-11-28",
+    "first": "2026-12-05",
     "in_season": 18,
-    "last": "2029-04-07",
+    "last": "2029-04-14",
     "priced": 18,
     "read": 100,
     "unpriced": 0
@@ -49164,9 +49164,9 @@
    "operator": "AGGRESSOR",
    "sailings": {
     "dated": 100,
-    "first": "2026-11-28",
+    "first": "2026-12-05",
     "in_season": 18,
-    "last": "2029-04-07",
+    "last": "2029-04-14",
     "priced": 18,
     "read": 100,
     "unpriced": 0
@@ -49186,9 +49186,9 @@
    "operator": "AGGRESSOR",
    "sailings": {
     "dated": 100,
-    "first": "2026-11-28",
+    "first": "2026-12-05",
     "in_season": 18,
-    "last": "2029-04-07",
+    "last": "2029-04-14",
     "priced": 18,
     "read": 100,
     "unpriced": 0
@@ -49207,12 +49207,12 @@
    "name": "Red Sea Blue Force 2",
    "operator": "BLUE FORCE",
    "sailings": {
-    "dated": 86,
-    "first": "2026-11-28",
+    "dated": 85,
+    "first": "2026-12-05",
     "in_season": 18,
     "last": "2028-12-30",
     "priced": 18,
-    "read": 86,
+    "read": 85,
     "unpriced": 0
    },
    "slug": "red-sea-blue-force-2",
@@ -49229,12 +49229,12 @@
    "name": "Reef Voyager",
    "operator": null,
    "sailings": {
-    "dated": 58,
-    "first": "2026-11-28",
+    "dated": 57,
+    "first": "2026-12-05",
     "in_season": 19,
     "last": "2027-12-25",
     "priced": 18,
-    "read": 58,
+    "read": 57,
     "unpriced": 3
    },
    "slug": "reef-voyager",
@@ -49274,12 +49274,12 @@
    "name": "MY Seawolf Dominator",
    "operator": "SEAWOLF DIVING SAFARI",
    "sailings": {
-    "dated": 45,
-    "first": "2026-11-28",
+    "dated": 44,
+    "first": "2026-12-05",
     "in_season": 17,
     "last": "2027-12-25",
     "priced": 17,
-    "read": 45,
+    "read": 44,
     "unpriced": 0
    },
    "slug": "my-seawolf-dominator",
@@ -49297,12 +49297,12 @@
    "name": "Seawolf Steel",
    "operator": "SEAWOLF DIVING SAFARI",
    "sailings": {
-    "dated": 46,
-    "first": "2026-11-28",
+    "dated": 45,
+    "first": "2026-12-05",
     "in_season": 18,
     "last": "2027-12-25",
     "priced": 18,
-    "read": 46,
+    "read": 45,
     "unpriced": 2
    },
    "slug": "seawolf-steel",
@@ -49320,12 +49320,12 @@
    "name": "Serenity",
    "operator": null,
    "sailings": {
-    "dated": 53,
-    "first": "2026-11-28",
+    "dated": 52,
+    "first": "2026-12-05",
     "in_season": 14,
     "last": "2027-12-25",
     "priced": 14,
-    "read": 53,
+    "read": 52,
     "unpriced": 0
    },
    "slug": "serenity",
@@ -49411,12 +49411,12 @@
    "name": "Snefro Target",
    "operator": "KING SNEFRO",
    "sailings": {
-    "dated": 57,
-    "first": "2026-11-28",
+    "dated": 56,
+    "first": "2026-12-05",
     "in_season": 18,
     "last": "2027-12-25",
     "priced": 18,
-    "read": 57,
+    "read": 56,
     "unpriced": 0
    },
    "slug": "snefro-target",
@@ -49434,12 +49434,12 @@
    "name": "South Moon 1",
    "operator": null,
    "sailings": {
-    "dated": 49,
-    "first": "2026-11-28",
+    "dated": 48,
+    "first": "2026-12-05",
     "in_season": 18,
     "last": "2027-12-25",
     "priced": 0,
-    "read": 49,
+    "read": 48,
     "unpriced": 39
    },
    "slug": "south-moon-1",
@@ -49478,13 +49478,13 @@
    "name": "Topaz",
    "operator": "SEAFARI",
    "sailings": {
-    "dated": 55,
-    "first": "2026-11-28",
+    "dated": 54,
+    "first": "2026-12-05",
     "in_season": 18,
     "last": "2028-09-09",
     "priced": 17,
-    "read": 55,
-    "unpriced": 17
+    "read": 54,
+    "unpriced": 16
    },
    "slug": "topaz",
    "specs": {
@@ -49501,12 +49501,12 @@
    "name": "Unity",
    "operator": null,
    "sailings": {
-    "dated": 48,
-    "first": "2026-11-28",
+    "dated": 47,
+    "first": "2026-12-05",
     "in_season": 18,
     "last": "2027-12-25",
     "priced": 14,
-    "read": 48,
+    "read": 47,
     "unpriced": 10
    },
    "slug": "unity",
