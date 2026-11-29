@@ -11,6 +11,125 @@
   "price_down": [],
   "fees": [
    {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "course",
+    "was": "not listed",
+    "now": "190-435 EUR / per_trip"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "dive_insurance",
+    "was": "included",
+    "now": "no longer listed"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "environment_tax",
+    "was": "not listed",
+    "now": "included"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "fuel_surcharge",
+    "was": "not listed",
+    "now": "included"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "gear_rental",
+    "was": "listed, no price",
+    "now": "190 EUR / per_trip"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "gratuities",
+    "was": "listed, no price",
+    "now": "no longer listed"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "marine_park",
+    "was": "120 EUR / per_trip",
+    "now": "235 EUR / per_trip"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "naturalist_guide",
+    "was": "not listed",
+    "now": "listed, no price"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "nitrox_course",
+    "was": "not listed",
+    "now": "235 EUR / per_trip"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "port_fees",
+    "was": "not listed",
+    "now": "included"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "private_guide",
+    "was": "included",
+    "now": "listed, no price"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "service_charge",
+    "was": "not listed",
+    "now": "110 EUR / per_trip"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "snorkel_gear",
+    "was": "not listed",
+    "now": "listed, no price"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "tank_15l",
+    "was": "listed, no price",
+    "now": "no longer listed"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "tax_vat",
+    "was": "not listed",
+    "now": "included"
+   },
+   {
+    "boat": "Dolce Vita Liveaboard, Egypt",
+    "code": "visa",
+    "was": "listed, no price",
+    "now": "no longer listed"
+   }
+  ],
+  "vessels_gone": [],
+  "vessels_emptied": [],
+  "months_gone": [],
+  "vessels_new": [],
+  "fx": [],
+  "price_rounding": 0,
+  "renumbered": 0,
+  "availability_newly_read": false,
+  "quiet": false,
+  "day": "2026-11-29"
+ },
+ {
+  "before": "HEAD",
+  "after": "2026-11-07",
+  "added": [],
+  "sold_out": [],
+  "returned": [],
+  "withdrawn": [],
+  "relisted": [],
+  "price_up": [],
+  "price_down": [],
+  "fees": [
+   {
     "boat": "Iceberg",
     "code": "combined_fees",
     "was": "140 EUR / per_trip",
@@ -39,70 +158,5 @@
   "availability_newly_read": false,
   "quiet": false,
   "day": "2026-11-22"
- },
- {
-  "before": "HEAD",
-  "after": "2026-11-07",
-  "added": [],
-  "sold_out": [],
-  "returned": [],
-  "withdrawn": [],
-  "relisted": [],
-  "price_up": [],
-  "price_down": [],
-  "fees": [
-   {
-    "boat": "Amelie Adventures",
-    "code": "fuel_surcharge",
-    "was": "not listed",
-    "now": "10 EUR / per_day"
-   },
-   {
-    "boat": "Amelie Adventures",
-    "code": "port_fees",
-    "was": "20 EUR / per_trip",
-    "now": "25 EUR / per_trip"
-   },
-   {
-    "boat": "Golden Dolphin",
-    "code": "gear_rental",
-    "was": "135 EUR / per_week",
-    "now": "150-302.5 EUR / per_trip"
-   },
-   {
-    "boat": "Golden Dolphin IV",
-    "code": "gear_rental",
-    "was": "135 EUR / per_week",
-    "now": "150-302.5 EUR / per_trip"
-   },
-   {
-    "boat": "Golden Imperial",
-    "code": "course",
-    "was": "150-265 EUR / per_trip",
-    "now": "120-265 EUR / per_trip"
-   },
-   {
-    "boat": "Golden Imperial",
-    "code": "gear_rental",
-    "was": "150 EUR / per_week",
-    "now": "150-302.5 EUR / per_trip"
-   },
-   {
-    "boat": "Hammerhead II",
-    "code": "combined_fees",
-    "was": "80 EUR / per_trip",
-    "now": "80-170 EUR / per_trip"
-   }
-  ],
-  "vessels_gone": [],
-  "vessels_emptied": [],
-  "months_gone": [],
-  "vessels_new": [],
-  "fx": [],
-  "price_rounding": 0,
-  "renumbered": 0,
-  "availability_newly_read": false,
-  "quiet": false,
-  "day": "2026-11-15"
  }
 ]

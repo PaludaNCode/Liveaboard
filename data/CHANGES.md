@@ -9,6 +9,28 @@ Do not edit by hand — the next run rewrites the file around this header.
 changes: HEAD -> 2026-11-07
 ===========================
 
+fees (16)
+  Dolce Vita Liveaboard, course           not listed -> 190-435 EUR / per_trip
+  Dolce Vita Liveaboard, dive_insurance   included -> no longer listed
+  Dolce Vita Liveaboard, environment_tax  not listed -> included
+  Dolce Vita Liveaboard, fuel_surcharge   not listed -> included
+  Dolce Vita Liveaboard, gear_rental      listed, no price -> 190 EUR / per_trip
+  Dolce Vita Liveaboard, gratuities       listed, no price -> no longer listed
+  Dolce Vita Liveaboard, marine_park      120 EUR / per_trip -> 235 EUR / per_trip
+  Dolce Vita Liveaboard, naturalist_guide not listed -> listed, no price
+  Dolce Vita Liveaboard, nitrox_course    not listed -> 235 EUR / per_trip
+  Dolce Vita Liveaboard, port_fees        not listed -> included
+  Dolce Vita Liveaboard, private_guide    included -> listed, no price
+  Dolce Vita Liveaboard, service_charge   not listed -> 110 EUR / per_trip
+  ... and 4 more not shown
+```
+
+## 2026-11-07
+
+```
+changes: HEAD -> 2026-11-07
+===========================
+
 fees (3)
   Iceberg                combined_fees    140 EUR / per_trip -> 50-140 EUR / per_trip
   New Sambo              marine_park      25-60 EUR / per_trip -> 25-145 EUR / per_trip
