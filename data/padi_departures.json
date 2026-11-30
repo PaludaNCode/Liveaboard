@@ -1,19 +1,6 @@
 {
- "collected": "2026-11-29",
+ "collected": "2026-11-30",
  "departures": {
-  "all-star-ghani::2026-11-30": {
-   "availability": 24,
-   "boat": "all-star-ghani",
-   "currency": "USD",
-   "end": "2026-12-07",
-   "itinerary": "Brothers Daedalus Elphinstone (Hurghada-Hurghada) 7 NIghts",
-   "nights": 7,
-   "padi_id": 1556283,
-   "price": 1248.0,
-   "slug": "all-star-ghani",
-   "start": "2026-11-30",
-   "was": 1248.0
-  },
   "all-star-ghani::2026-12-07": {
    "availability": 24,
    "boat": "all-star-ghani",
@@ -637,19 +624,6 @@
    "slug": "all-star-ghani",
    "start": "2027-12-27",
    "was": 1135.0
-  },
-  "all-star-red-sea::2026-11-30": {
-   "availability": 6,
-   "boat": "all-star-red-sea",
-   "currency": "USD",
-   "end": "2026-12-07",
-   "itinerary": "Brothers - Daedalus - Elphinstone: SHARK WEEK (Hurghada - Hurghada) 7 Nights",
-   "nights": 7,
-   "padi_id": 1547610,
-   "price": 1836.0,
-   "slug": "all-star-scuba-scene",
-   "start": "2026-11-30",
-   "was": 2295.0
   },
   "all-star-red-sea::2026-12-07": {
    "availability": 0,
@@ -1692,7 +1666,7 @@
    "was": 1350.0
   },
   "alsuraya::2027-04-24": {
-   "availability": 16,
+   "availability": 14,
    "boat": "alsuraya",
    "currency": "EUR",
    "end": "2027-05-01",
@@ -2043,7 +2017,7 @@
    "was": 1350.0
   },
   "alsuraya::2027-11-06": {
-   "availability": 22,
+   "availability": 20,
    "boat": "alsuraya",
    "currency": "EUR",
    "end": "2027-11-13",
@@ -2145,19 +2119,6 @@
    "slug": "alsuraya",
    "start": "2027-12-25",
    "was": 1150.0
-  },
-  "amelie-adventures::2026-11-30": {
-   "availability": 0,
-   "boat": "amelie-adventures",
-   "currency": "EUR",
-   "end": "2026-12-03",
-   "itinerary": "Best Of Hurghada (Hurghada - Hurghada) 3 Nights",
-   "nights": 3,
-   "padi_id": 1532797,
-   "price": 485.0,
-   "slug": "amelie-adventures",
-   "start": "2026-11-30",
-   "was": 485.0
   },
   "amelie-adventures::2026-12-04": {
    "availability": 5,
@@ -3406,19 +3367,6 @@
    "slug": "amelie-adventures",
    "start": "2028-03-28",
    "was": 485.0
-  },
-  "amelie::2026-11-30": {
-   "availability": 0,
-   "boat": "amelie",
-   "currency": "EUR",
-   "end": "2026-12-03",
-   "itinerary": "Best of Hurghada - Mini Safari (Hurghada - Hurghada) 3 nights",
-   "nights": 3,
-   "padi_id": 1529911,
-   "price": 435.0,
-   "slug": "amelie-safari",
-   "start": "2026-11-30",
-   "was": 435.0
   },
   "amelie::2026-12-04": {
    "availability": 0,
@@ -4705,6 +4653,19 @@
    "price": 435.0,
    "slug": "amelie-safari",
    "start": "2028-01-22",
+   "was": 435.0
+  },
+  "amelie::2028-01-26": {
+   "availability": 12,
+   "boat": "amelie",
+   "currency": "EUR",
+   "end": "2028-01-29",
+   "itinerary": "Best of Hurghada - Mini Safari (Hurghada - Hurghada) 3 nights",
+   "nights": 3,
+   "padi_id": 1560741,
+   "price": 435.0,
+   "slug": "amelie-safari",
+   "start": "2028-01-26",
    "was": 435.0
   },
   "anemone::2026-12-05": {
@@ -7502,19 +7463,6 @@
    "start": "2027-09-11",
    "was": 590.0
   },
-  "bella-3::2026-11-30": {
-   "availability": 0,
-   "boat": "bella-3",
-   "currency": "EUR",
-   "end": "2026-12-04",
-   "itinerary": "Thistlegorm, Dunraven, Ras Mohammed & Tiran (Sharm El Sheikh - Sharm El Sheikh) 4 Nights",
-   "nights": 4,
-   "padi_id": 1542532,
-   "price": 760.0,
-   "slug": "bella-3",
-   "start": "2026-11-30",
-   "was": 760.0
-  },
   "bella-3::2026-12-05": {
    "availability": 20,
    "boat": "bella-3",
@@ -8374,7 +8322,7 @@
    "was": 1281.0
   },
   "blue-horizon::2027-02-13": {
-   "availability": 4,
+   "availability": 8,
    "boat": "blue-horizon",
    "currency": "USD",
    "end": "2027-02-20",
@@ -8426,7 +8374,7 @@
    "was": 1281.0
   },
   "blue-horizon::2027-03-13": {
-   "availability": 14,
+   "availability": 16,
    "boat": "blue-horizon",
    "currency": "USD",
    "end": "2027-03-20",
@@ -8530,7 +8478,7 @@
    "was": 1743.0
   },
   "blue-horizon::2027-05-15": {
-   "availability": 19,
+   "availability": 16,
    "boat": "blue-horizon",
    "currency": "USD",
    "end": "2027-05-22",
@@ -8595,7 +8543,7 @@
    "was": 1743.0
   },
   "blue-horizon::2027-06-19": {
-   "availability": 19,
+   "availability": 20,
    "boat": "blue-horizon",
    "currency": "USD",
    "end": "2027-06-26",
@@ -8621,7 +8569,7 @@
    "was": 1526.0
   },
   "blue-horizon::2027-07-17": {
-   "availability": 23,
+   "availability": 24,
    "boat": "blue-horizon",
    "currency": "USD",
    "end": "2027-07-24",
@@ -9648,7 +9596,7 @@
    "was": 1155.0
   },
   "blue-melody::2026-12-19": {
-   "availability": 0,
+   "availability": 1,
    "boat": "blue-melody",
    "currency": "USD",
    "end": "2026-12-26",
@@ -9687,7 +9635,7 @@
    "was": 1386.0
   },
   "blue-melody::2027-01-09": {
-   "availability": 0,
+   "availability": 1,
    "boat": "blue-melody",
    "currency": "USD",
    "end": "2027-01-16",
@@ -9765,7 +9713,7 @@
    "was": 1281.0
   },
   "blue-melody::2027-03-27": {
-   "availability": 12,
+   "availability": 10,
    "boat": "blue-melody",
    "currency": "USD",
    "end": "2027-04-03",
@@ -9843,7 +9791,7 @@
    "was": 1526.0
   },
   "blue-melody::2027-05-08": {
-   "availability": 16,
+   "availability": 14,
    "boat": "blue-melody",
    "currency": "USD",
    "end": "2027-05-15",
@@ -10012,7 +9960,7 @@
    "was": 1743.0
   },
   "blue-melody::2027-08-21": {
-   "availability": 26,
+   "availability": 24,
    "boat": "blue-melody",
    "currency": "USD",
    "end": "2027-08-28",
@@ -10168,7 +10116,7 @@
    "was": 1526.0
   },
   "blue-melody::2027-11-13": {
-   "availability": 17,
+   "availability": 15,
    "boat": "blue-melody",
    "currency": "USD",
    "end": "2027-11-20",
@@ -10194,7 +10142,7 @@
    "was": 1526.0
   },
   "blue-melody::2027-11-27": {
-   "availability": 0,
+   "availability": 26,
    "boat": "blue-melody",
    "currency": "USD",
    "end": "2027-12-04",
@@ -11091,7 +11039,7 @@
    "was": 1025.0
   },
   "blue-pearl::2027-04-29": {
-   "availability": 20,
+   "availability": 19,
    "boat": "blue-pearl",
    "currency": "EUR",
    "end": "2027-05-06",
@@ -12937,7 +12885,7 @@
    "was": 1515.0
   },
   "blue::2027-04-22": {
-   "availability": 17,
+   "availability": 18,
    "boat": "blue",
    "currency": "EUR",
    "end": "2027-04-29",
@@ -13938,7 +13886,7 @@
    "was": 1080.0
   },
   "discovery-i::2027-01-09": {
-   "availability": 12,
+   "availability": 11,
    "boat": "discovery-i",
    "currency": "EUR",
    "end": "2027-01-16",
@@ -13977,7 +13925,7 @@
    "was": 1025.0
   },
   "discovery-i::2027-01-30": {
-   "availability": 18,
+   "availability": 16,
    "boat": "discovery-i",
    "currency": "EUR",
    "end": "2027-02-06",
@@ -15251,7 +15199,7 @@
    "was": 1050.0
   },
   "discovery-ii::2027-03-20": {
-   "availability": 8,
+   "availability": 10,
    "boat": "discovery-ii",
    "currency": "EUR",
    "end": "2027-03-27",
@@ -15381,7 +15329,7 @@
    "was": 1100.0
   },
   "discovery-ii::2027-05-29": {
-   "availability": 20,
+   "availability": 18,
    "boat": "discovery-ii",
    "currency": "EUR",
    "end": "2027-06-05",
@@ -15446,7 +15394,7 @@
    "was": 1050.0
   },
   "discovery-ii::2027-07-03": {
-   "availability": 16,
+   "availability": 0,
    "boat": "discovery-ii",
    "currency": "EUR",
    "end": "2027-07-10",
@@ -15485,7 +15433,7 @@
    "was": 1050.0
   },
   "discovery-ii::2027-07-24": {
-   "availability": 12,
+   "availability": 6,
    "boat": "discovery-ii",
    "currency": "EUR",
    "end": "2027-07-31",
@@ -15498,7 +15446,7 @@
    "was": 1050.0
   },
   "discovery-ii::2027-07-31": {
-   "availability": 12,
+   "availability": 9,
    "boat": "discovery-ii",
    "currency": "EUR",
    "end": "2027-08-07",
@@ -15641,7 +15589,7 @@
    "was": 1150.0
   },
   "discovery-ii::2027-10-16": {
-   "availability": 9,
+   "availability": 5,
    "boat": "discovery-ii",
    "currency": "EUR",
    "end": "2027-10-23",
@@ -16408,7 +16356,7 @@
    "was": 1600.0
   },
   "dune-longara::2027-04-17": {
-   "availability": 5,
+   "availability": 4,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2027-04-24",
@@ -16460,7 +16408,7 @@
    "was": 1700.0
   },
   "dune-longara::2027-05-15": {
-   "availability": 21,
+   "availability": 17,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2027-05-22",
@@ -16538,7 +16486,7 @@
    "was": 1600.0
   },
   "dune-longara::2027-06-26": {
-   "availability": 23,
+   "availability": 24,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2027-07-03",
@@ -16876,7 +16824,7 @@
    "was": 1500.0
   },
   "dune-longara::2028-03-11": {
-   "availability": 30,
+   "availability": 0,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2028-03-18",
@@ -17578,7 +17526,7 @@
    "was": 2800.0
   },
   "dune-silky::2027-04-24": {
-   "availability": 19,
+   "availability": 18,
    "boat": "dune-silky",
    "currency": "EUR",
    "end": "2027-05-01",
@@ -17734,7 +17682,7 @@
    "was": 1500.0
   },
   "dune-silky::2027-07-17": {
-   "availability": 20,
+   "availability": 18,
    "boat": "dune-silky",
    "currency": "EUR",
    "end": "2027-07-31",
@@ -17825,7 +17773,7 @@
    "was": 1400.0
   },
   "dune-silky::2027-09-11": {
-   "availability": 17,
+   "availability": 19,
    "boat": "dune-silky",
    "currency": "EUR",
    "end": "2027-09-25",
@@ -18644,7 +18592,7 @@
    "was": 1100.0
   },
   "dune-titan::2027-03-13": {
-   "availability": 27,
+   "availability": 26,
    "boat": "dune-titan",
    "currency": "EUR",
    "end": "2027-03-20",
@@ -18657,7 +18605,7 @@
    "was": 1200.0
   },
   "dune-titan::2027-03-20": {
-   "availability": 18,
+   "availability": 19,
    "boat": "dune-titan",
    "currency": "EUR",
    "end": "2027-03-27",
@@ -18683,7 +18631,7 @@
    "was": 1100.0
   },
   "dune-titan::2027-04-03": {
-   "availability": 30,
+   "availability": 28,
    "boat": "dune-titan",
    "currency": "EUR",
    "end": "2027-04-10",
@@ -18696,7 +18644,7 @@
    "was": 1200.0
   },
   "dune-titan::2027-04-10": {
-   "availability": 22,
+   "availability": 20,
    "boat": "dune-titan",
    "currency": "EUR",
    "end": "2027-04-17",
@@ -18787,7 +18735,7 @@
    "was": 1150.0
   },
   "dune-titan::2027-05-29": {
-   "availability": 25,
+   "availability": 24,
    "boat": "dune-titan",
    "currency": "EUR",
    "end": "2027-06-05",
@@ -18995,7 +18943,7 @@
    "was": 1240.0
   },
   "dune-titan::2027-10-16": {
-   "availability": 17,
+   "availability": 20,
    "boat": "dune-titan",
    "currency": "EUR",
    "end": "2027-10-23",
@@ -19827,7 +19775,7 @@
    "was": 1200.0
   },
   "emperor-asmaa::2027-02-19": {
-   "availability": 18,
+   "availability": 17,
    "boat": "emperor-asmaa",
    "currency": "EUR",
    "end": "2027-02-26",
@@ -19931,7 +19879,7 @@
    "was": 1200.0
   },
   "emperor-asmaa::2027-04-16": {
-   "availability": 18,
+   "availability": 17,
    "boat": "emperor-asmaa",
    "currency": "EUR",
    "end": "2027-04-23",
@@ -20919,7 +20867,7 @@
    "was": 1300.0
   },
   "emperor-elite::2027-01-07": {
-   "availability": 15,
+   "availability": 13,
    "boat": "emperor-elite",
    "currency": "EUR",
    "end": "2027-01-14",
@@ -21179,7 +21127,7 @@
    "was": 1550.0
   },
   "emperor-elite::2027-07-08": {
-   "availability": 15,
+   "availability": 17,
    "boat": "emperor-elite",
    "currency": "EUR",
    "end": "2027-07-15",
@@ -21764,7 +21712,7 @@
    "was": 1650.0
   },
   "emperor-elite::2028-09-28": {
-   "availability": 22,
+   "availability": 24,
    "boat": "emperor-elite",
    "currency": "EUR",
    "end": "2028-10-05",
@@ -24026,7 +23974,7 @@
    "was": 2695.0
   },
   "explorer-ventures-grand-sea-explorer::2027-09-30": {
-   "availability": 18,
+   "availability": 22,
    "boat": "explorer-ventures-grand-sea-explorer",
    "currency": "USD",
    "end": "2027-10-07",
@@ -25013,19 +24961,6 @@
    "start": "2027-04-24",
    "was": 1200.0
   },
-  "ghazala-adventure::2026-11-30": {
-   "availability": 0,
-   "boat": "ghazala-adventure",
-   "currency": "EUR",
-   "end": "2026-12-07",
-   "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
-   "nights": 7,
-   "padi_id": 1544351,
-   "price": 1400.0,
-   "slug": "ghazala-adventure",
-   "start": "2026-11-30",
-   "was": 1400.0
-  },
   "ghazala-adventure::2026-12-07": {
    "availability": 0,
    "boat": "ghazala-adventure",
@@ -25688,19 +25623,6 @@
    "slug": "ghazala-adventure",
    "start": "2028-01-03",
    "was": 1500.0
-  },
-  "ghazala-explorer::2026-11-30": {
-   "availability": 4,
-   "boat": "ghazala-explorer",
-   "currency": "EUR",
-   "end": "2026-12-07",
-   "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
-   "nights": 7,
-   "padi_id": 1541640,
-   "price": 1300.0,
-   "slug": "ghazala-explorer",
-   "start": "2026-11-30",
-   "was": 1300.0
   },
   "ghazala-explorer::2026-12-07": {
    "availability": 3,
@@ -26379,7 +26301,7 @@
    "was": 1500.0
   },
   "grand-discovery::2026-12-12": {
-   "availability": 6,
+   "availability": 8,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2026-12-19",
@@ -26392,7 +26314,7 @@
    "was": 1500.0
   },
   "grand-discovery::2026-12-19": {
-   "availability": 13,
+   "availability": 11,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2026-12-26",
@@ -26405,7 +26327,7 @@
    "was": 1225.0
   },
   "grand-discovery::2026-12-26": {
-   "availability": 1,
+   "availability": 0,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-01-02",
@@ -26418,7 +26340,7 @@
    "was": 1250.0
   },
   "grand-discovery::2027-01-02": {
-   "availability": 22,
+   "availability": 21,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-01-09",
@@ -26470,7 +26392,7 @@
    "was": 1250.0
   },
   "grand-discovery::2027-01-30": {
-   "availability": 35,
+   "availability": 33,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-02-06",
@@ -26483,7 +26405,7 @@
    "was": 1225.0
   },
   "grand-discovery::2027-02-06": {
-   "availability": 26,
+   "availability": 25,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-02-13",
@@ -26509,7 +26431,7 @@
    "was": 1250.0
   },
   "grand-discovery::2027-02-20": {
-   "availability": 29,
+   "availability": 27,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-02-27",
@@ -26678,7 +26600,7 @@
    "was": 1275.0
   },
   "grand-discovery::2027-05-22": {
-   "availability": 33,
+   "availability": 32,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-05-29",
@@ -26821,7 +26743,7 @@
    "was": 1250.0
   },
   "grand-discovery::2027-08-07": {
-   "availability": 27,
+   "availability": 28,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-08-14",
@@ -29655,7 +29577,7 @@
    "was": 650.0
   },
   "independence-ii::2026-12-03": {
-   "availability": 2,
+   "availability": 13,
    "boat": "independence-ii",
    "currency": "EUR",
    "end": "2026-12-10",
@@ -29850,7 +29772,7 @@
    "was": 1959.0
   },
   "independence-ii::2027-09-16": {
-   "availability": 21,
+   "availability": 19,
    "boat": "independence-ii",
    "currency": "EUR",
    "end": "2027-09-23",
@@ -31228,14 +31150,14 @@
    "was": 1520.0
   },
   "red-sea-aggressor-ii::2026-12-05": {
-   "availability": 12,
+   "availability": 0,
    "boat": "red-sea-aggressor-ii",
    "currency": "USD",
    "end": "2026-12-12",
    "itinerary": "Northern Red Sea, Ras Mohamed and Straits of Tiran 7 Nights (Hurghada -Hurghada)",
    "nights": 7,
    "padi_id": 1508940,
-   "price": 999.0,
+   "price": 2760.0,
    "slug": "red-sea-aggressor-ii",
    "start": "2026-12-05",
    "was": 2760.0
@@ -32632,7 +32554,7 @@
    "was": 2699.0
   },
   "red-sea-aggressor-iv::2027-03-27": {
-   "availability": 19,
+   "availability": 16,
    "boat": "red-sea-aggressor-iv",
    "currency": "USD",
    "end": "2027-04-03",
@@ -32665,7 +32587,7 @@
    "itinerary": "Brothers/Daedalus/Elphinstone (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1513357,
-   "price": 2699.0,
+   "price": 999.0,
    "slug": "red-sea-aggressor-iv",
    "start": "2027-04-10",
    "was": 2699.0
@@ -32678,7 +32600,7 @@
    "itinerary": "St. Johns & Daedalus (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1513356,
-   "price": 2699.0,
+   "price": 999.0,
    "slug": "red-sea-aggressor-iv",
    "start": "2027-04-17",
    "was": 2699.0
@@ -32691,7 +32613,7 @@
    "itinerary": "Brothers/Daedalus/Elphinstone (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1513355,
-   "price": 2699.0,
+   "price": 999.0,
    "slug": "red-sea-aggressor-iv",
    "start": "2027-04-24",
    "was": 2699.0
@@ -32704,7 +32626,7 @@
    "itinerary": "St. Johns & Daedalus (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1513358,
-   "price": 2699.0,
+   "price": 999.0,
    "slug": "red-sea-aggressor-iv",
    "start": "2027-05-01",
    "was": 2699.0
@@ -32717,7 +32639,7 @@
    "itinerary": "St. Johns & Daedalus (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1513359,
-   "price": 2699.0,
+   "price": 999.0,
    "slug": "red-sea-aggressor-iv",
    "start": "2027-05-08",
    "was": 2699.0
@@ -32730,7 +32652,7 @@
    "itinerary": "St. Johns & Daedalus (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1513363,
-   "price": 2699.0,
+   "price": 999.0,
    "slug": "red-sea-aggressor-iv",
    "start": "2027-05-15",
    "was": 2699.0
@@ -32743,7 +32665,7 @@
    "itinerary": "Brothers/Daedalus/Elphinstone (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1513364,
-   "price": 2699.0,
+   "price": 999.0,
    "slug": "red-sea-aggressor-iv",
    "start": "2027-05-22",
    "was": 2699.0
@@ -32756,7 +32678,7 @@
    "itinerary": "St. Johns & Daedalus (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1513361,
-   "price": 2699.0,
+   "price": 999.0,
    "slug": "red-sea-aggressor-iv",
    "start": "2027-05-29",
    "was": 2699.0
@@ -32769,7 +32691,7 @@
    "itinerary": "Brothers/Daedalus/Elphinstone (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1513365,
-   "price": 2699.0,
+   "price": 999.0,
    "slug": "red-sea-aggressor-iv",
    "start": "2027-06-05",
    "was": 2699.0
@@ -32782,7 +32704,7 @@
    "itinerary": "St. Johns & Daedalus (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1513362,
-   "price": 2699.0,
+   "price": 999.0,
    "slug": "red-sea-aggressor-iv",
    "start": "2027-06-12",
    "was": 2699.0
@@ -32795,7 +32717,7 @@
    "itinerary": "Brothers/Daedalus/Elphinstone (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1513360,
-   "price": 2699.0,
+   "price": 999.0,
    "slug": "red-sea-aggressor-iv",
    "start": "2027-06-19",
    "was": 2699.0
@@ -33887,7 +33809,7 @@
    "itinerary": "Deep South - Elba Reef (Hamata - Hamata) 9 Nights",
    "nights": 9,
    "padi_id": 1532932,
-   "price": 1427.0,
+   "price": 3598.0,
    "slug": "red-sea-aggressor-v",
    "start": "2027-02-25",
    "was": 3598.0
@@ -33945,7 +33867,7 @@
    "was": 2799.0
   },
   "red-sea-aggressor-v::2027-04-03": {
-   "availability": 24,
+   "availability": 20,
    "boat": "red-sea-aggressor-v",
    "currency": "USD",
    "end": "2027-04-10",
@@ -33958,7 +33880,7 @@
    "was": 2799.0
   },
   "red-sea-aggressor-v::2027-04-10": {
-   "availability": 23,
+   "availability": 21,
    "boat": "red-sea-aggressor-v",
    "currency": "USD",
    "end": "2027-04-17",
@@ -33991,7 +33913,7 @@
    "itinerary": "Deep South - Elba Reef (Hamata - Hamata) 7 Nights",
    "nights": 7,
    "padi_id": 1532940,
-   "price": 2799.0,
+   "price": 899.0,
    "slug": "red-sea-aggressor-v",
    "start": "2027-04-24",
    "was": 2799.0
@@ -34004,7 +33926,7 @@
    "itinerary": "Deep South - Rocky & Zabargad Islands (Hamata - Hamata) 7 Nights",
    "nights": 7,
    "padi_id": 1532939,
-   "price": 2799.0,
+   "price": 899.0,
    "slug": "red-sea-aggressor-v",
    "start": "2027-05-01",
    "was": 2799.0
@@ -34017,7 +33939,7 @@
    "itinerary": "Deep South - Elba Reef (Hamata - Hamata) 7 Nights",
    "nights": 7,
    "padi_id": 1532943,
-   "price": 2799.0,
+   "price": 899.0,
    "slug": "red-sea-aggressor-v",
    "start": "2027-05-08",
    "was": 2799.0
@@ -34030,7 +33952,7 @@
    "itinerary": "Deep South - Rocky & Zabargad Islands (Hamata - Hamata) 7 Nights",
    "nights": 7,
    "padi_id": 1532942,
-   "price": 2799.0,
+   "price": 899.0,
    "slug": "red-sea-aggressor-v",
    "start": "2027-05-15",
    "was": 2799.0
@@ -34043,7 +33965,7 @@
    "itinerary": "Deep South - Elba Reef (Hamata - Hamata) 7 Nights",
    "nights": 7,
    "padi_id": 1532944,
-   "price": 2799.0,
+   "price": 899.0,
    "slug": "red-sea-aggressor-v",
    "start": "2027-05-22",
    "was": 2799.0
@@ -34056,7 +33978,7 @@
    "itinerary": "Deep South - Rocky & Zabargad Islands (Hamata - Hamata) 7 Nights",
    "nights": 7,
    "padi_id": 1532945,
-   "price": 2799.0,
+   "price": 899.0,
    "slug": "red-sea-aggressor-v",
    "start": "2027-05-29",
    "was": 2799.0
@@ -34069,7 +33991,7 @@
    "itinerary": "Deep South - Elba Reef (Hamata - Hamata) 7 Nights",
    "nights": 7,
    "padi_id": 1532946,
-   "price": 2799.0,
+   "price": 899.0,
    "slug": "red-sea-aggressor-v",
    "start": "2027-06-05",
    "was": 2799.0
@@ -34082,7 +34004,7 @@
    "itinerary": "Deep South - Rocky & Zabargad Islands (Hamata - Hamata) 7 Nights",
    "nights": 7,
    "padi_id": 1532947,
-   "price": 2799.0,
+   "price": 899.0,
    "slug": "red-sea-aggressor-v",
    "start": "2027-06-12",
    "was": 2799.0
@@ -34095,7 +34017,7 @@
    "itinerary": "Deep South - Elba Reef (Hamata - Hamata) 7 Nights",
    "nights": 7,
    "padi_id": 1532949,
-   "price": 2799.0,
+   "price": 899.0,
    "slug": "red-sea-aggressor-v",
    "start": "2027-06-19",
    "was": 2799.0
@@ -34179,7 +34101,7 @@
    "was": 2799.0
   },
   "red-sea-aggressor-v::2027-08-07": {
-   "availability": 21,
+   "availability": 19,
    "boat": "red-sea-aggressor-v",
    "currency": "USD",
    "end": "2027-08-14",
@@ -37624,7 +37546,7 @@
    "was": 1090.0
   },
   "seawolf-dominator::2027-05-22": {
-   "availability": 17,
+   "availability": 16,
    "boat": "seawolf-dominator",
    "currency": "EUR",
    "end": "2027-05-29",
@@ -38495,7 +38417,7 @@
    "was": 1540.0
   },
   "seawolf-steel::2027-11-13": {
-   "availability": 28,
+   "availability": 0,
    "boat": "seawolf-steel",
    "currency": "EUR",
    "end": "2027-11-20",
@@ -38690,7 +38612,7 @@
    "was": 1250.0
   },
   "serenity::2027-01-30": {
-   "availability": 13,
+   "availability": 10,
    "boat": "serenity",
    "currency": "EUR",
    "end": "2027-02-06",
@@ -38911,7 +38833,7 @@
    "was": 850.0
   },
   "serenity::2027-05-22": {
-   "availability": 13,
+   "availability": 10,
    "boat": "serenity",
    "currency": "EUR",
    "end": "2027-05-29",
@@ -38924,7 +38846,7 @@
    "was": 1400.0
   },
   "serenity::2027-05-29": {
-   "availability": 14,
+   "availability": 13,
    "boat": "serenity",
    "currency": "EUR",
    "end": "2027-06-05",
@@ -39106,7 +39028,7 @@
    "was": 1450.0
   },
   "serenity::2027-10-09": {
-   "availability": 14,
+   "availability": 13,
    "boat": "serenity",
    "currency": "EUR",
    "end": "2027-10-16",
@@ -39951,7 +39873,7 @@
    "was": 479.0
   },
   "snefro-pearl::2026-12-09": {
-   "availability": 2,
+   "availability": 0,
    "boat": "snefro-pearl",
    "currency": "EUR",
    "end": "2026-12-12",
@@ -43799,7 +43721,7 @@
    "was": 1280.0
   },
   "topaz::2027-04-24": {
-   "availability": 26,
+   "availability": 25,
    "boat": "topaz",
    "currency": "EUR",
    "end": "2027-05-01",

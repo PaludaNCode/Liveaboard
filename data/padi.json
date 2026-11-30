@@ -1,5 +1,5 @@
 {
- "collected": "2026-11-29",
+ "collected": "2026-11-30",
  "source": "padi.com",
  "trips": {
   "all-star-ghani::Brothers Daedalus Elphinstone (Hurghada - Hurghada)": {
@@ -48159,12 +48159,12 @@
    "name": "All Star - Ghani",
    "operator": "ALL STAR LIVEABOARDS",
    "sailings": {
-    "dated": 49,
-    "first": "2026-11-30",
+    "dated": 48,
+    "first": "2026-12-07",
     "in_season": 18,
     "last": "2027-12-27",
     "priced": 18,
-    "read": 49,
+    "read": 48,
     "unpriced": 0
    },
    "slug": "all-star-ghani",
@@ -48182,12 +48182,12 @@
    "name": "All Star - Scuba Scene",
    "operator": "ALL STAR LIVEABOARDS",
    "sailings": {
-    "dated": 66,
-    "first": "2026-11-30",
+    "dated": 65,
+    "first": "2026-12-07",
     "in_season": 17,
     "last": "2028-06-26",
     "priced": 17,
-    "read": 66,
+    "read": 65,
     "unpriced": 0
    },
    "slug": "all-star-scuba-scene",
@@ -48227,9 +48227,9 @@
    "operator": "AMELIE SAFARI",
    "sailings": {
     "dated": 100,
-    "first": "2026-11-30",
+    "first": "2026-12-04",
     "in_season": 30,
-    "last": "2028-01-22",
+    "last": "2028-01-26",
     "priced": 30,
     "read": 100,
     "unpriced": 0
@@ -48249,12 +48249,12 @@
    "name": "Amelie Adventures",
    "operator": "AMELIE SAFARI",
    "sailings": {
-    "dated": 98,
-    "first": "2026-11-30",
+    "dated": 97,
+    "first": "2026-12-04",
     "in_season": 25,
     "last": "2028-03-28",
     "priced": 24,
-    "read": 98,
+    "read": 97,
     "unpriced": 1
    },
    "slug": "amelie-adventures",
@@ -48405,12 +48405,12 @@
    "name": "Bella 3",
    "operator": "BELLA LIVEABOARDS",
    "sailings": {
-    "dated": 63,
-    "first": "2026-11-30",
+    "dated": 62,
+    "first": "2026-12-05",
     "in_season": 22,
     "last": "2027-12-25",
     "priced": 22,
-    "read": 63,
+    "read": 62,
     "unpriced": 0
    },
    "slug": "bella-3",
@@ -48903,12 +48903,12 @@
    "name": "Ghazala Adventure",
    "operator": "OCEAN TRIBE",
    "sailings": {
-    "dated": 52,
-    "first": "2026-11-30",
+    "dated": 51,
+    "first": "2026-12-07",
     "in_season": 18,
     "last": "2028-01-03",
     "priced": 18,
-    "read": 52,
+    "read": 51,
     "unpriced": 0
    },
    "slug": "ghazala-adventure",
@@ -48925,12 +48925,12 @@
    "name": "Ghazala Explorer",
    "operator": "OCEAN TRIBE",
    "sailings": {
-    "dated": 52,
-    "first": "2026-11-30",
+    "dated": 51,
+    "first": "2026-12-07",
     "in_season": 18,
     "last": "2028-01-03",
     "priced": 18,
-    "read": 52,
+    "read": 51,
     "unpriced": 0
    },
    "slug": "ghazala-explorer",
