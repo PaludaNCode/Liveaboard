@@ -1,5 +1,5 @@
 {
- "collected": "2026-11-30",
+ "collected": "2026-12-01",
  "departures": {
   "all-star-ghani::2026-12-07": {
    "availability": 24,
@@ -28,7 +28,7 @@
    "was": 960.0
   },
   "all-star-ghani::2026-12-21": {
-   "availability": 22,
+   "availability": 21,
    "boat": "all-star-ghani",
    "currency": "USD",
    "end": "2026-12-28",
@@ -678,7 +678,7 @@
    "was": 2025.0
   },
   "all-star-red-sea::2027-03-01": {
-   "availability": 8,
+   "availability": 6,
    "boat": "all-star-red-sea",
    "currency": "USD",
    "end": "2027-03-08",
@@ -1224,7 +1224,7 @@
    "was": 2095.0
   },
   "all-star-red-sea::2027-12-27": {
-   "availability": 8,
+   "availability": 6,
    "boat": "all-star-red-sea",
    "currency": "USD",
    "end": "2028-01-03",
@@ -1530,7 +1530,7 @@
    "itinerary": "North and Straits of Tiran (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1555601,
-   "price": 1035.0,
+   "price": 1150.0,
    "slug": "alsuraya",
    "start": "2027-02-06",
    "was": 1150.0
@@ -1543,7 +1543,7 @@
    "itinerary": "North and Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1555606,
-   "price": 1125.0,
+   "price": 1250.0,
    "slug": "alsuraya",
    "start": "2027-02-13",
    "was": 1250.0
@@ -1562,7 +1562,7 @@
    "was": 1150.0
   },
   "alsuraya::2027-02-27": {
-   "availability": 16,
+   "availability": 14,
    "boat": "alsuraya",
    "currency": "EUR",
    "end": "2027-03-06",
@@ -1686,7 +1686,7 @@
    "itinerary": "Brother - Deadalus and Elphinstone (Hurghada - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1555611,
-   "price": 1350.0,
+   "price": 1215.0,
    "slug": "alsuraya",
    "start": "2027-05-01",
    "was": 1350.0
@@ -1699,7 +1699,7 @@
    "itinerary": "Deadalus, Rocky, Zabrgad and Elphinstone (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1555612,
-   "price": 1400.0,
+   "price": 1260.0,
    "slug": "alsuraya",
    "start": "2027-05-08",
    "was": 1400.0
@@ -1800,26 +1800,13 @@
    "boat": "alsuraya",
    "currency": "EUR",
    "end": "2027-07-10",
-   "itinerary": "Brother, Deadalus and Elphinstone (Port Ghalib - Hurghada) 7 Nights",
+   "itinerary": "Brother - Deadalus and Elphinstone (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1555629,
    "price": 1215.0,
    "slug": "alsuraya",
    "start": "2027-07-03",
    "was": 1350.0
-  },
-  "alsuraya::2027-07-10": {
-   "availability": 24,
-   "boat": "alsuraya",
-   "currency": "EUR",
-   "end": "2027-07-17",
-   "itinerary": "North and Brothers (Hurghada - Hurghada) 7 Nights",
-   "nights": 7,
-   "padi_id": 1555622,
-   "price": 1125.0,
-   "slug": "alsuraya",
-   "start": "2027-07-10",
-   "was": 1250.0
   },
   "alsuraya::2027-07-17": {
    "availability": 18,
@@ -2017,7 +2004,7 @@
    "was": 1350.0
   },
   "alsuraya::2027-11-06": {
-   "availability": 20,
+   "availability": 18,
    "boat": "alsuraya",
    "currency": "EUR",
    "end": "2027-11-13",
@@ -3473,7 +3460,7 @@
    "was": 435.0
   },
   "amelie::2027-01-07": {
-   "availability": 1,
+   "availability": 3,
    "boat": "amelie",
    "currency": "EUR",
    "end": "2027-01-10",
@@ -4988,7 +4975,7 @@
    "itinerary": "North Wrecks (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1534404,
-   "price": 1584.0,
+   "price": 1980.0,
    "slug": "my-aphrodite",
    "start": "2026-12-26",
    "was": 1980.0
@@ -5118,7 +5105,7 @@
    "itinerary": "North Wrecks (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1548698,
-   "price": 1584.0,
+   "price": 1980.0,
    "slug": "my-aphrodite",
    "start": "2027-04-17",
    "was": 1980.0
@@ -5131,7 +5118,7 @@
    "itinerary": "Sataya, Fury Shoals (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548697,
-   "price": 1584.0,
+   "price": 1980.0,
    "slug": "my-aphrodite",
    "start": "2027-04-24",
    "was": 1980.0
@@ -5144,7 +5131,7 @@
    "itinerary": "Sataya, Fury Shoals (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548700,
-   "price": 1536.0,
+   "price": 1920.0,
    "slug": "my-aphrodite",
    "start": "2027-05-01",
    "was": 1920.0
@@ -5209,7 +5196,7 @@
    "itinerary": "North Wrecks (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1548734,
-   "price": 1584.0,
+   "price": 1980.0,
    "slug": "my-aphrodite",
    "start": "2027-06-05",
    "was": 1980.0
@@ -5261,7 +5248,7 @@
    "itinerary": "North - Brothers (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1548726,
-   "price": 1845.0,
+   "price": 2050.0,
    "slug": "my-aphrodite",
    "start": "2027-07-03",
    "was": 2050.0
@@ -5274,7 +5261,7 @@
    "itinerary": "North \u2013 Straits of Tiran (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1548725,
-   "price": 1683.0,
+   "price": 1870.0,
    "slug": "my-aphrodite",
    "start": "2027-07-10",
    "was": 1870.0
@@ -5287,7 +5274,7 @@
    "itinerary": "North Wrecks (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1561851,
-   "price": 1728.0,
+   "price": 1920.0,
    "slug": "my-aphrodite",
    "start": "2027-07-17",
    "was": 1920.0
@@ -5326,7 +5313,7 @@
    "itinerary": "North Classic (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1548722,
-   "price": 1800.0,
+   "price": 2000.0,
    "slug": "my-aphrodite",
    "start": "2027-08-07",
    "was": 2000.0
@@ -5339,7 +5326,7 @@
    "itinerary": "North Classic (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1548716,
-   "price": 1800.0,
+   "price": 2000.0,
    "slug": "my-aphrodite",
    "start": "2027-08-14",
    "was": 2000.0
@@ -5365,7 +5352,7 @@
    "itinerary": "North Classic (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1548721,
-   "price": 1728.0,
+   "price": 1920.0,
    "slug": "my-aphrodite",
    "start": "2027-08-28",
    "was": 1920.0
@@ -5378,7 +5365,7 @@
    "itinerary": "North Brother Islands (Hurghada - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548728,
-   "price": 1845.0,
+   "price": 2050.0,
    "slug": "my-aphrodite",
    "start": "2027-09-04",
    "was": 2050.0
@@ -5391,7 +5378,7 @@
    "itinerary": "Brothers \u2013 Daedalus \u2013 Elphinstone (Port Ghalib - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1548715,
-   "price": 1881.0,
+   "price": 2090.0,
    "slug": "my-aphrodite",
    "start": "2027-09-11",
    "was": 2090.0
@@ -5404,7 +5391,7 @@
    "itinerary": "North \u2013 Straits of Tiran (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1548729,
-   "price": 1782.0,
+   "price": 1980.0,
    "slug": "my-aphrodite",
    "start": "2027-09-18",
    "was": 1980.0
@@ -5417,7 +5404,7 @@
    "itinerary": "Brothers - Daedalus - Elphinstone (Hurghada - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548730,
-   "price": 1881.0,
+   "price": 2090.0,
    "slug": "my-aphrodite",
    "start": "2027-09-25",
    "was": 2090.0
@@ -6431,7 +6418,7 @@
    "itinerary": "Dahab Sinai (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550798,
-   "price": 1614.05,
+   "price": 1699.0,
    "slug": "my-avo",
    "start": "2027-06-05",
    "was": 1699.0
@@ -6457,7 +6444,7 @@
    "itinerary": "North and Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550800,
-   "price": 1519.05,
+   "price": 1599.0,
    "slug": "my-avo",
    "start": "2027-06-19",
    "was": 1599.0
@@ -6470,7 +6457,7 @@
    "itinerary": "Dahab Sinai (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550801,
-   "price": 1614.05,
+   "price": 1699.0,
    "slug": "my-avo",
    "start": "2027-06-26",
    "was": 1699.0
@@ -6483,7 +6470,7 @@
    "itinerary": "BDE - Golden Triangle (Hurghada - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1550802,
-   "price": 1614.05,
+   "price": 1699.0,
    "slug": "my-avo",
    "start": "2027-07-03",
    "was": 1699.0
@@ -6496,7 +6483,7 @@
    "itinerary": "TURTLE WATCH EGYPT Family & Beginner Tour (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1550803,
-   "price": 1614.05,
+   "price": 1699.0,
    "slug": "my-avo",
    "start": "2027-07-10",
    "was": 1699.0
@@ -6522,7 +6509,7 @@
    "itinerary": "The Best of the South (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1550805,
-   "price": 1614.05,
+   "price": 1699.0,
    "slug": "my-avo",
    "start": "2027-07-24",
    "was": 1699.0
@@ -6535,20 +6522,20 @@
    "itinerary": "North Ras Mohamed (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550808,
-   "price": 1709.05,
+   "price": 1799.0,
    "slug": "my-avo",
    "start": "2027-08-21",
    "was": 1799.0
   },
   "avo::2027-08-28": {
-   "availability": 18,
+   "availability": 20,
    "boat": "avo",
    "currency": "EUR",
    "end": "2027-09-04",
    "itinerary": "North and Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550814,
-   "price": 1519.05,
+   "price": 1599.0,
    "slug": "my-avo",
    "start": "2027-08-28",
    "was": 1599.0
@@ -6561,7 +6548,7 @@
    "itinerary": "North Tiran (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550810,
-   "price": 1519.05,
+   "price": 1599.0,
    "slug": "my-avo",
    "start": "2027-09-04",
    "was": 1599.0
@@ -6574,7 +6561,7 @@
    "itinerary": "The Best of the South Classic (Hurghada - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1550811,
-   "price": 1614.05,
+   "price": 1699.0,
    "slug": "my-avo",
    "start": "2027-09-11",
    "was": 1699.0
@@ -6600,7 +6587,7 @@
    "itinerary": "North Tiran (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550813,
-   "price": 1614.05,
+   "price": 1699.0,
    "slug": "my-avo",
    "start": "2027-09-25",
    "was": 1699.0
@@ -6613,7 +6600,7 @@
    "itinerary": "BDE - Golden Triangle (Hurghada - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1550815,
-   "price": 1709.05,
+   "price": 1799.0,
    "slug": "my-avo",
    "start": "2027-10-02",
    "was": 1799.0
@@ -6639,7 +6626,7 @@
    "itinerary": "The Best of the South (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1550817,
-   "price": 1709.05,
+   "price": 1799.0,
    "slug": "my-avo",
    "start": "2027-10-16",
    "was": 1799.0
@@ -6652,7 +6639,7 @@
    "itinerary": "The Best of the South (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1550818,
-   "price": 1709.05,
+   "price": 1799.0,
    "slug": "my-avo",
    "start": "2027-10-23",
    "was": 1799.0
@@ -6704,7 +6691,7 @@
    "itinerary": "BDE - Golden Triangle (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550823,
-   "price": 1439.1,
+   "price": 1599.0,
    "slug": "my-avo",
    "start": "2027-11-27",
    "was": 1599.0
@@ -6717,7 +6704,7 @@
    "itinerary": "BDE - Golden Triangle (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550824,
-   "price": 1439.1,
+   "price": 1599.0,
    "slug": "my-avo",
    "start": "2027-12-04",
    "was": 1599.0
@@ -6730,7 +6717,7 @@
    "itinerary": "North and Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550825,
-   "price": 1349.1,
+   "price": 1499.0,
    "slug": "my-avo",
    "start": "2027-12-11",
    "was": 1499.0
@@ -6743,7 +6730,7 @@
    "itinerary": "North Ras Mohamed (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550826,
-   "price": 1349.1,
+   "price": 1499.0,
    "slug": "my-avo",
    "start": "2027-12-18",
    "was": 1499.0
@@ -6756,7 +6743,7 @@
    "itinerary": "North Tiran (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550827,
-   "price": 1349.1,
+   "price": 1499.0,
    "slug": "my-avo",
    "start": "2027-12-25",
    "was": 1499.0
@@ -6931,7 +6918,7 @@
    "was": 590.0
   },
   "bella-2::2027-04-07": {
-   "availability": 19,
+   "availability": 20,
    "boat": "bella-2",
    "currency": "EUR",
    "end": "2027-04-10",
@@ -8290,7 +8277,7 @@
    "itinerary": "Northern Red Sea Wrecks & Reefs (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526462,
-   "price": 640.5,
+   "price": 1281.0,
    "slug": "mv-blue-horizon",
    "start": "2027-01-23",
    "was": 1281.0
@@ -8303,7 +8290,7 @@
    "itinerary": "Red Sea Wrecks (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526461,
-   "price": 640.5,
+   "price": 1281.0,
    "slug": "mv-blue-horizon",
    "start": "2027-01-30",
    "was": 1281.0
@@ -8316,20 +8303,20 @@
    "itinerary": "Northern Red Sea Wrecks & Reefs (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526463,
-   "price": 1024.8,
+   "price": 1281.0,
    "slug": "mv-blue-horizon",
    "start": "2027-02-06",
    "was": 1281.0
   },
   "blue-horizon::2027-02-13": {
-   "availability": 8,
+   "availability": 6,
    "boat": "blue-horizon",
    "currency": "USD",
    "end": "2027-02-20",
    "itinerary": "Red Sea Wrecks (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526460,
-   "price": 768.6,
+   "price": 1281.0,
    "slug": "mv-blue-horizon",
    "start": "2027-02-13",
    "was": 1281.0
@@ -8355,7 +8342,7 @@
    "itinerary": "Red Sea Wrecks (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526465,
-   "price": 1108.8,
+   "price": 1386.0,
    "slug": "mv-blue-horizon",
    "start": "2027-02-27",
    "was": 1386.0
@@ -8374,14 +8361,14 @@
    "was": 1281.0
   },
   "blue-horizon::2027-03-13": {
-   "availability": 16,
+   "availability": 14,
    "boat": "blue-horizon",
    "currency": "USD",
    "end": "2027-03-20",
    "itinerary": "Red Sea Wrecks (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526468,
-   "price": 768.6,
+   "price": 1281.0,
    "slug": "mv-blue-horizon",
    "start": "2027-03-13",
    "was": 1281.0
@@ -8394,7 +8381,7 @@
    "itinerary": "Northern Red Sea Wrecks & Reefs (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526467,
-   "price": 896.7,
+   "price": 1281.0,
    "slug": "mv-blue-horizon",
    "start": "2027-03-20",
    "was": 1281.0
@@ -8407,7 +8394,7 @@
    "itinerary": "Red Sea Wrecks (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526469,
-   "price": 896.7,
+   "price": 1281.0,
    "slug": "mv-blue-horizon",
    "start": "2027-03-27",
    "was": 1281.0
@@ -8420,7 +8407,7 @@
    "itinerary": "Brothers, Daedalus & Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526470,
-   "price": 1220.1,
+   "price": 1743.0,
    "slug": "mv-blue-horizon",
    "start": "2027-04-03",
    "was": 1743.0
@@ -8485,7 +8472,7 @@
    "itinerary": "Northern Red Sea & Brothers (Hurghada - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1527351,
-   "price": 1068.2,
+   "price": 1526.0,
    "slug": "mv-blue-horizon",
    "start": "2027-05-15",
    "was": 1526.0
@@ -8498,7 +8485,7 @@
    "itinerary": "Daedalus & St Johns  (Port Galib - Port Galib) 7 nights",
    "nights": 7,
    "padi_id": 1557144,
-   "price": 1220.1,
+   "price": 1743.0,
    "slug": "mv-blue-horizon",
    "start": "2027-05-22",
    "was": 1743.0
@@ -8537,7 +8524,7 @@
    "itinerary": "Brothers, Daedalus & Elphinstone (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1527355,
-   "price": 1220.1,
+   "price": 1743.0,
    "slug": "mv-blue-horizon",
    "start": "2027-06-12",
    "was": 1743.0
@@ -8550,7 +8537,7 @@
    "itinerary": "Brothers, Daedalus & Elphinstone (Port Galib - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1527356,
-   "price": 1220.1,
+   "price": 1743.0,
    "slug": "mv-blue-horizon",
    "start": "2027-06-19",
    "was": 1743.0
@@ -8576,7 +8563,7 @@
    "itinerary": "Brothers, Daedalus & Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1527361,
-   "price": 1307.25,
+   "price": 1743.0,
    "slug": "mv-blue-horizon",
    "start": "2027-07-17",
    "was": 1743.0
@@ -8589,7 +8576,7 @@
    "itinerary": "Brothers, Daedalus & Elphinstone (Hurghada - Port Galib) 7 nights",
    "nights": 7,
    "padi_id": 1527362,
-   "price": 1307.25,
+   "price": 1743.0,
    "slug": "mv-blue-horizon",
    "start": "2027-07-24",
    "was": 1743.0
@@ -8615,7 +8602,7 @@
    "itinerary": "Daedalus & St Johns  (Port Galib - Port Galib) 7 nights",
    "nights": 7,
    "padi_id": 1527363,
-   "price": 1307.25,
+   "price": 1743.0,
    "slug": "mv-blue-horizon",
    "start": "2027-08-07",
    "was": 1743.0
@@ -8628,7 +8615,7 @@
    "itinerary": "Rocky, Zabargad & St. Johns (Port Galib -Port Galib) - 7 Nights",
    "nights": 7,
    "padi_id": 1527359,
-   "price": 1307.25,
+   "price": 1743.0,
    "slug": "mv-blue-horizon",
    "start": "2027-08-14",
    "was": 1743.0
@@ -8641,7 +8628,7 @@
    "itinerary": "Brothers, Daedalus & Elphinstone (Port Galib - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1527360,
-   "price": 1307.25,
+   "price": 1743.0,
    "slug": "mv-blue-horizon",
    "start": "2027-08-21",
    "was": 1743.0
@@ -8680,7 +8667,7 @@
    "itinerary": "Ultimate Red Sea (Hurghada - Port Ghalib) 10 Nights",
    "nights": 10,
    "padi_id": 1527365,
-   "price": 2329.0,
+   "price": 2740.0,
    "slug": "mv-blue-horizon",
    "start": "2027-09-11",
    "was": 2740.0
@@ -8751,7 +8738,7 @@
    "was": 1918.0
   },
   "blue-horizon::2027-10-30": {
-   "availability": 10,
+   "availability": 8,
    "boat": "blue-horizon",
    "currency": "USD",
    "end": "2027-11-06",
@@ -9284,7 +9271,7 @@
    "was": 1946.0
   },
   "blue-horizon::2028-10-07": {
-   "availability": 0,
+   "availability": 26,
    "boat": "blue-horizon",
    "currency": "USD",
    "end": "2028-10-14",
@@ -9349,7 +9336,7 @@
    "was": 1547.0
   },
   "blue-horizon::2028-11-11": {
-   "availability": 26,
+   "availability": 0,
    "boat": "blue-horizon",
    "currency": "USD",
    "end": "2028-11-18",
@@ -9603,7 +9590,7 @@
    "itinerary": "Red Sea Wrecks (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1510684,
-   "price": 577.5,
+   "price": 1155.0,
    "slug": "my-blue-melody",
    "start": "2026-12-19",
    "was": 1155.0
@@ -9642,7 +9629,7 @@
    "itinerary": "Red Sea Wrecks (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1550277,
-   "price": 640.5,
+   "price": 1281.0,
    "slug": "my-blue-melody",
    "start": "2027-01-09",
    "was": 1281.0
@@ -9694,7 +9681,7 @@
    "itinerary": "Red Sea Wrecks (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526478,
-   "price": 1108.8,
+   "price": 1386.0,
    "slug": "my-blue-melody",
    "start": "2027-03-13",
    "was": 1386.0
@@ -9707,20 +9694,20 @@
    "itinerary": "Northern Red Sea Wrecks & Reefs (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526479,
-   "price": 896.7,
+   "price": 1281.0,
    "slug": "my-blue-melody",
    "start": "2027-03-20",
    "was": 1281.0
   },
   "blue-melody::2027-03-27": {
-   "availability": 10,
+   "availability": 9,
    "boat": "blue-melody",
    "currency": "USD",
    "end": "2027-04-03",
    "itinerary": "Red Sea Wrecks (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526480,
-   "price": 768.6,
+   "price": 1281.0,
    "slug": "my-blue-melody",
    "start": "2027-03-27",
    "was": 1281.0
@@ -9746,7 +9733,7 @@
    "itinerary": "Northern Red Sea & Brothers (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526483,
-   "price": 1068.2,
+   "price": 1526.0,
    "slug": "my-blue-melody",
    "start": "2027-04-10",
    "was": 1526.0
@@ -9772,7 +9759,7 @@
    "itinerary": "Northern Red Sea Wrecks & Reefs (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526484,
-   "price": 1068.2,
+   "price": 1526.0,
    "slug": "my-blue-melody",
    "start": "2027-04-24",
    "was": 1526.0
@@ -9798,7 +9785,7 @@
    "itinerary": "Brothers, Daedalus & Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1526486,
-   "price": 1220.1,
+   "price": 1743.0,
    "slug": "my-blue-melody",
    "start": "2027-05-08",
    "was": 1743.0
@@ -9811,7 +9798,7 @@
    "itinerary": "Brothers, Daedalus & Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1526504,
-   "price": 1220.1,
+   "price": 1743.0,
    "slug": "my-blue-melody",
    "start": "2027-05-15",
    "was": 1743.0
@@ -9824,7 +9811,7 @@
    "itinerary": "Northern Red Sea & Brothers (Hurghada - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1526505,
-   "price": 1068.2,
+   "price": 1526.0,
    "slug": "my-blue-melody",
    "start": "2027-05-22",
    "was": 1526.0
@@ -9850,20 +9837,20 @@
    "itinerary": "Brothers, Daedalus & Elphinstone (Port Ghalib - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526507,
-   "price": 1220.1,
+   "price": 1743.0,
    "slug": "my-blue-melody",
    "start": "2027-06-05",
    "was": 1743.0
   },
   "blue-melody::2027-06-12": {
-   "availability": 0,
+   "availability": 10,
    "boat": "blue-melody",
    "currency": "USD",
    "end": "2027-06-19",
    "itinerary": "Northern Red Sea Wrecks & Reefs (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526508,
-   "price": 1068.2,
+   "price": 1526.0,
    "slug": "my-blue-melody",
    "start": "2027-06-12",
    "was": 1526.0
@@ -9876,7 +9863,7 @@
    "itinerary": "Brothers, Daedalus & Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1526509,
-   "price": 1220.1,
+   "price": 1743.0,
    "slug": "my-blue-melody",
    "start": "2027-06-19",
    "was": 1743.0
@@ -9902,7 +9889,7 @@
    "itinerary": "Northern Red Sea Wrecks & Reefs (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1526511,
-   "price": 1144.5,
+   "price": 1526.0,
    "slug": "my-blue-melody",
    "start": "2027-07-17",
    "was": 1526.0
@@ -9941,20 +9928,20 @@
    "itinerary": "Daedalus and St Johns (Port Ghalib- Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1527371,
-   "price": 1307.25,
+   "price": 1743.0,
    "slug": "my-blue-melody",
    "start": "2027-08-07",
    "was": 1743.0
   },
   "blue-melody::2027-08-14": {
-   "availability": 23,
+   "availability": 22,
    "boat": "blue-melody",
    "currency": "USD",
    "end": "2027-08-21",
    "itinerary": "Rocky, Zabargad & St. Johns (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1527370,
-   "price": 1307.25,
+   "price": 1743.0,
    "slug": "my-blue-melody",
    "start": "2027-08-14",
    "was": 1743.0
@@ -9967,7 +9954,7 @@
    "itinerary": "Brothers, Daedalus & Elphinstone (Port Ghalib - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1527372,
-   "price": 1307.25,
+   "price": 1743.0,
    "slug": "my-blue-melody",
    "start": "2027-08-21",
    "was": 1743.0
@@ -9993,7 +9980,7 @@
    "itinerary": "Brothers, Daedalus & Elphinstone (Hurghada - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1527376,
-   "price": 1630.3,
+   "price": 1918.0,
    "slug": "my-blue-melody",
    "start": "2027-09-04",
    "was": 1918.0
@@ -11208,7 +11195,7 @@
    "was": 1250.0
   },
   "blue-pearl::2027-07-29": {
-   "availability": 0,
+   "availability": 4,
    "boat": "blue-pearl",
    "currency": "EUR",
    "end": "2027-08-05",
@@ -11364,7 +11351,7 @@
    "was": 1300.0
   },
   "blue-pearl::2027-10-21": {
-   "availability": 20,
+   "availability": 8,
    "boat": "blue-pearl",
    "currency": "EUR",
    "end": "2027-10-28",
@@ -11728,7 +11715,7 @@
    "was": 1190.0
   },
   "blue-seas::2027-06-17": {
-   "availability": 12,
+   "availability": 11,
    "boat": "blue-seas",
    "currency": "EUR",
    "end": "2027-06-24",
@@ -13821,17 +13808,17 @@
    "was": 855.0
   },
   "discovery-i::2026-12-05": {
-   "availability": 1,
+   "availability": 0,
    "boat": "discovery-i",
    "currency": "EUR",
    "end": "2026-12-12",
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1532051,
-   "price": 864.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2026-12-05",
-   "was": 1080.0
+   "was": 900.0
   },
   "discovery-i::2026-12-12": {
    "availability": 0,
@@ -13841,20 +13828,20 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1532050,
-   "price": 820.0,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2026-12-12",
    "was": 1025.0
   },
   "discovery-i::2026-12-19": {
-   "availability": 14,
+   "availability": 13,
    "boat": "discovery-i",
    "currency": "EUR",
    "end": "2026-12-26",
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1532053,
-   "price": 720.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2026-12-19",
    "was": 900.0
@@ -13867,7 +13854,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1532052,
-   "price": 864.0,
+   "price": 1080.0,
    "slug": "my-discovery-i",
    "start": "2026-12-26",
    "was": 1080.0
@@ -13880,20 +13867,20 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1559029,
-   "price": 864.0,
+   "price": 1080.0,
    "slug": "my-discovery-i",
    "start": "2027-01-02",
    "was": 1080.0
   },
   "discovery-i::2027-01-09": {
-   "availability": 11,
+   "availability": 10,
    "boat": "discovery-i",
    "currency": "EUR",
    "end": "2027-01-16",
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1559025,
-   "price": 820.0,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2027-01-09",
    "was": 1025.0
@@ -13906,7 +13893,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1559024,
-   "price": 720.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-01-16",
    "was": 900.0
@@ -13919,7 +13906,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1559028,
-   "price": 820.0,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2027-01-23",
    "was": 1025.0
@@ -13932,7 +13919,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1559021,
-   "price": 720.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-01-30",
    "was": 900.0
@@ -13945,7 +13932,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1559023,
-   "price": 720.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-02-06",
    "was": 900.0
@@ -13958,7 +13945,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1559026,
-   "price": 820.0,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2027-02-13",
    "was": 1025.0
@@ -13971,7 +13958,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1559022,
-   "price": 720.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-02-20",
    "was": 900.0
@@ -13984,7 +13971,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1559027,
-   "price": 820.0,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2027-02-27",
    "was": 1025.0
@@ -13997,20 +13984,20 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550687,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-03-06",
    "was": 900.0
   },
   "discovery-i::2027-03-13": {
-   "availability": 19,
+   "availability": 17,
    "boat": "discovery-i",
    "currency": "EUR",
    "end": "2027-03-20",
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550688,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-03-13",
    "was": 900.0
@@ -14023,7 +14010,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550717,
-   "price": 871.25,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2027-03-20",
    "was": 1025.0
@@ -14036,23 +14023,23 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550718,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-03-27",
    "was": 900.0
   },
   "discovery-i::2027-04-03": {
-   "availability": 18,
+   "availability": 8,
    "boat": "discovery-i",
    "currency": "EUR",
    "end": "2027-04-10",
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550719,
-   "price": 790.5,
+   "price": 1116.0,
    "slug": "my-discovery-i",
    "start": "2027-04-03",
-   "was": 930.0
+   "was": 1116.0
   },
   "discovery-i::2027-04-10": {
    "availability": 20,
@@ -14062,7 +14049,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550720,
-   "price": 790.5,
+   "price": 930.0,
    "slug": "my-discovery-i",
    "start": "2027-04-10",
    "was": 930.0
@@ -14075,7 +14062,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550721,
-   "price": 913.75,
+   "price": 1075.0,
    "slug": "my-discovery-i",
    "start": "2027-04-17",
    "was": 1075.0
@@ -14088,7 +14075,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550684,
-   "price": 790.5,
+   "price": 930.0,
    "slug": "my-discovery-i",
    "start": "2027-04-24",
    "was": 930.0
@@ -14101,7 +14088,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550686,
-   "price": 913.75,
+   "price": 1075.0,
    "slug": "my-discovery-i",
    "start": "2027-05-01",
    "was": 1075.0
@@ -14114,7 +14101,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550691,
-   "price": 790.5,
+   "price": 930.0,
    "slug": "my-discovery-i",
    "start": "2027-05-08",
    "was": 930.0
@@ -14127,7 +14114,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550692,
-   "price": 913.75,
+   "price": 1075.0,
    "slug": "my-discovery-i",
    "start": "2027-05-15",
    "was": 1075.0
@@ -14140,7 +14127,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550693,
-   "price": 913.75,
+   "price": 1075.0,
    "slug": "my-discovery-i",
    "start": "2027-05-22",
    "was": 1075.0
@@ -14153,7 +14140,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550694,
-   "price": 913.75,
+   "price": 1075.0,
    "slug": "my-discovery-i",
    "start": "2027-05-29",
    "was": 1075.0
@@ -14166,7 +14153,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550682,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-06-05",
    "was": 900.0
@@ -14179,7 +14166,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550707,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-06-12",
    "was": 900.0
@@ -14192,7 +14179,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550706,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-06-19",
    "was": 900.0
@@ -14205,7 +14192,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550708,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-06-26",
    "was": 900.0
@@ -14218,7 +14205,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550709,
-   "price": 918.0,
+   "price": 1080.0,
    "slug": "my-discovery-i",
    "start": "2027-07-03",
    "was": 1080.0
@@ -14231,7 +14218,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550695,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-07-10",
    "was": 900.0
@@ -14244,7 +14231,7 @@
    "itinerary": "Brothers/ Daedalus and Elphinstone (Hurghada- Port Ghalib) - 7 Nights",
    "nights": 7,
    "padi_id": 1550696,
-   "price": 871.25,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2027-07-17",
    "was": 1025.0
@@ -14257,7 +14244,7 @@
    "itinerary": "St. Johns, Fury Shoal, Elphinstone (Port Ghalib - Port Ghalib) - 7 Nights",
    "nights": 7,
    "padi_id": 1550697,
-   "price": 850.0,
+   "price": 1000.0,
    "slug": "my-discovery-i",
    "start": "2027-07-24",
    "was": 1000.0
@@ -14270,7 +14257,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Port Ghalib - Port Ghalib) - 7 Nights",
    "nights": 7,
    "padi_id": 1550698,
-   "price": 871.25,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2027-07-31",
    "was": 1025.0
@@ -14283,7 +14270,7 @@
    "itinerary": "Brothers/ Daedalus and Elphinstone (Port Ghalib - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550699,
-   "price": 871.25,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2027-08-07",
    "was": 1025.0
@@ -14296,7 +14283,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550714,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-08-14",
    "was": 900.0
@@ -14309,7 +14296,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550715,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-08-21",
    "was": 900.0
@@ -14322,7 +14309,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550716,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-08-28",
    "was": 900.0
@@ -14504,7 +14491,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550710,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-12-04",
    "was": 900.0
@@ -14517,7 +14504,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550711,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-12-11",
    "was": 900.0
@@ -14530,7 +14517,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550712,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-12-18",
    "was": 900.0
@@ -14543,7 +14530,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550713,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2027-12-25",
    "was": 900.0
@@ -14556,7 +14543,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560326,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-01-01",
    "was": 900.0
@@ -14569,7 +14556,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560325,
-   "price": 871.25,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2028-01-08",
    "was": 1025.0
@@ -14582,7 +14569,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560324,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-01-15",
    "was": 900.0
@@ -14595,7 +14582,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560327,
-   "price": 871.25,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2028-01-22",
    "was": 1025.0
@@ -14608,7 +14595,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560322,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-01-29",
    "was": 900.0
@@ -14621,7 +14608,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560323,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-02-05",
    "was": 900.0
@@ -14634,7 +14621,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560331,
-   "price": 871.25,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2028-02-12",
    "was": 1025.0
@@ -14647,7 +14634,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560328,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-02-19",
    "was": 900.0
@@ -14660,7 +14647,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560335,
-   "price": 871.25,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2028-02-26",
    "was": 1025.0
@@ -14673,7 +14660,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560338,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-03-04",
    "was": 900.0
@@ -14686,7 +14673,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560341,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-03-11",
    "was": 900.0
@@ -14699,7 +14686,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560342,
-   "price": 871.25,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2028-03-18",
    "was": 1025.0
@@ -14712,7 +14699,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560329,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-03-25",
    "was": 900.0
@@ -14725,7 +14712,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560337,
-   "price": 790.5,
+   "price": 930.0,
    "slug": "my-discovery-i",
    "start": "2028-04-01",
    "was": 930.0
@@ -14738,7 +14725,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560340,
-   "price": 790.5,
+   "price": 930.0,
    "slug": "my-discovery-i",
    "start": "2028-04-08",
    "was": 930.0
@@ -14751,7 +14738,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560332,
-   "price": 913.75,
+   "price": 1075.0,
    "slug": "my-discovery-i",
    "start": "2028-04-15",
    "was": 1075.0
@@ -14764,7 +14751,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560333,
-   "price": 790.5,
+   "price": 930.0,
    "slug": "my-discovery-i",
    "start": "2028-04-22",
    "was": 930.0
@@ -14777,7 +14764,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560346,
-   "price": 913.75,
+   "price": 1075.0,
    "slug": "my-discovery-i",
    "start": "2028-04-29",
    "was": 1075.0
@@ -14790,7 +14777,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560334,
-   "price": 790.5,
+   "price": 930.0,
    "slug": "my-discovery-i",
    "start": "2028-05-06",
    "was": 930.0
@@ -14803,7 +14790,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560353,
-   "price": 913.75,
+   "price": 1075.0,
    "slug": "my-discovery-i",
    "start": "2028-05-13",
    "was": 1075.0
@@ -14816,7 +14803,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560344,
-   "price": 790.5,
+   "price": 930.0,
    "slug": "my-discovery-i",
    "start": "2028-05-20",
    "was": 930.0
@@ -14829,7 +14816,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560330,
-   "price": 913.75,
+   "price": 1075.0,
    "slug": "my-discovery-i",
    "start": "2028-05-27",
    "was": 1075.0
@@ -14842,7 +14829,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560339,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-06-03",
    "was": 900.0
@@ -14855,7 +14842,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560361,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-06-10",
    "was": 900.0
@@ -14868,7 +14855,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560336,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-06-17",
    "was": 900.0
@@ -14881,7 +14868,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560351,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-06-24",
    "was": 900.0
@@ -14894,7 +14881,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560350,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-07-01",
    "was": 900.0
@@ -14907,7 +14894,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560347,
-   "price": 871.25,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2028-07-08",
    "was": 1025.0
@@ -14920,7 +14907,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560348,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-07-15",
    "was": 900.0
@@ -14933,7 +14920,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560352,
-   "price": 871.25,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2028-07-22",
    "was": 1025.0
@@ -14946,7 +14933,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560343,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-07-29",
    "was": 900.0
@@ -14959,7 +14946,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560356,
-   "price": 871.25,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2028-08-05",
    "was": 1025.0
@@ -14972,7 +14959,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560362,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-08-12",
    "was": 900.0
@@ -14985,7 +14972,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560354,
-   "price": 871.25,
+   "price": 1025.0,
    "slug": "my-discovery-i",
    "start": "2028-08-19",
    "was": 1025.0
@@ -14998,7 +14985,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560355,
-   "price": 765.0,
+   "price": 900.0,
    "slug": "my-discovery-i",
    "start": "2028-08-26",
    "was": 900.0
@@ -15121,14 +15108,14 @@
    "was": 960.0
   },
   "discovery-ii::2027-02-06": {
-   "availability": 15,
+   "availability": 13,
    "boat": "discovery-ii",
    "currency": "EUR",
    "end": "2027-02-13",
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552393,
-   "price": 920.0,
+   "price": 1150.0,
    "slug": "my-discovery-ii",
    "start": "2027-02-06",
    "was": 1150.0
@@ -15141,7 +15128,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552392,
-   "price": 920.0,
+   "price": 1150.0,
    "slug": "my-discovery-ii",
    "start": "2027-02-13",
    "was": 1150.0
@@ -15154,7 +15141,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552394,
-   "price": 920.0,
+   "price": 1150.0,
    "slug": "my-discovery-ii",
    "start": "2027-02-20",
    "was": 1150.0
@@ -15167,20 +15154,20 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552395,
-   "price": 920.0,
+   "price": 1150.0,
    "slug": "my-discovery-ii",
    "start": "2027-02-27",
    "was": 1150.0
   },
   "discovery-ii::2027-03-06": {
-   "availability": 14,
+   "availability": 13,
    "boat": "discovery-ii",
    "currency": "EUR",
    "end": "2027-03-13",
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552396,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-03-06",
    "was": 1050.0
@@ -15193,7 +15180,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552403,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-03-13",
    "was": 1050.0
@@ -15206,7 +15193,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552399,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-03-20",
    "was": 1050.0
@@ -15219,7 +15206,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552397,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-03-27",
    "was": 1050.0
@@ -15232,7 +15219,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552402,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2027-04-03",
    "was": 1100.0
@@ -15245,7 +15232,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552404,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2027-04-10",
    "was": 1100.0
@@ -15258,7 +15245,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552401,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2027-04-17",
    "was": 1100.0
@@ -15271,20 +15258,20 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552408,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2027-04-24",
    "was": 1100.0
   },
   "discovery-ii::2027-05-01": {
-   "availability": 11,
+   "availability": 13,
    "boat": "discovery-ii",
    "currency": "EUR",
    "end": "2027-05-08",
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552419,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2027-05-01",
    "was": 1100.0
@@ -15297,7 +15284,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552398,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2027-05-08",
    "was": 1100.0
@@ -15310,7 +15297,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552400,
-   "price": 1122.0,
+   "price": 1320.0,
    "slug": "my-discovery-ii",
    "start": "2027-05-15",
    "was": 1320.0
@@ -15323,7 +15310,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552427,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2027-05-22",
    "was": 1100.0
@@ -15336,7 +15323,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552406,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2027-05-29",
    "was": 1100.0
@@ -15349,20 +15336,20 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552418,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-06-05",
    "was": 1050.0
   },
   "discovery-ii::2027-06-12": {
-   "availability": 19,
+   "availability": 17,
    "boat": "discovery-ii",
    "currency": "EUR",
    "end": "2027-06-19",
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552421,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-06-12",
    "was": 1050.0
@@ -15375,7 +15362,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552432,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-06-19",
    "was": 1050.0
@@ -15388,7 +15375,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552415,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-06-26",
    "was": 1050.0
@@ -15401,7 +15388,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552434,
-   "price": 807.5,
+   "price": 950.0,
    "slug": "my-discovery-ii",
    "start": "2027-07-03",
    "was": 950.0
@@ -15414,7 +15401,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552423,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-07-10",
    "was": 1050.0
@@ -15427,7 +15414,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552424,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-07-17",
    "was": 1050.0
@@ -15440,20 +15427,20 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552428,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-07-24",
    "was": 1050.0
   },
   "discovery-ii::2027-07-31": {
-   "availability": 9,
+   "availability": 11,
    "boat": "discovery-ii",
    "currency": "EUR",
    "end": "2027-08-07",
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552407,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-07-31",
    "was": 1050.0
@@ -15466,7 +15453,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552420,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-08-07",
    "was": 1050.0
@@ -15479,7 +15466,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552426,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-08-14",
    "was": 1050.0
@@ -15492,7 +15479,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552431,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-08-21",
    "was": 1050.0
@@ -15505,7 +15492,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1552409,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2027-08-28",
    "was": 1050.0
@@ -15687,7 +15674,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560375,
-   "price": 977.5,
+   "price": 1150.0,
    "slug": "my-discovery-ii",
    "start": "2028-02-05",
    "was": 1150.0
@@ -15700,7 +15687,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560402,
-   "price": 977.5,
+   "price": 1150.0,
    "slug": "my-discovery-ii",
    "start": "2028-02-12",
    "was": 1150.0
@@ -15713,7 +15700,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560378,
-   "price": 977.5,
+   "price": 1150.0,
    "slug": "my-discovery-ii",
    "start": "2028-02-19",
    "was": 1150.0
@@ -15726,7 +15713,7 @@
    "itinerary": "Daedalus - Rocky - Zabargad - Elphinstone (Port Ghalib - Port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1560411,
-   "price": 977.5,
+   "price": 1150.0,
    "slug": "my-discovery-ii",
    "start": "2028-02-26",
    "was": 1150.0
@@ -15739,7 +15726,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560392,
-   "price": 977.5,
+   "price": 1150.0,
    "slug": "my-discovery-ii",
    "start": "2028-03-04",
    "was": 1150.0
@@ -15752,7 +15739,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560404,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-03-11",
    "was": 1050.0
@@ -15765,7 +15752,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560381,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-03-18",
    "was": 1050.0
@@ -15778,7 +15765,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560395,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-03-25",
    "was": 1050.0
@@ -15791,7 +15778,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560408,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2028-04-01",
    "was": 1100.0
@@ -15804,7 +15791,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560377,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2028-04-08",
    "was": 1100.0
@@ -15817,7 +15804,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560394,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2028-04-15",
    "was": 1100.0
@@ -15830,7 +15817,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560403,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2028-04-22",
    "was": 1100.0
@@ -15843,7 +15830,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560389,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2028-04-29",
    "was": 1100.0
@@ -15856,7 +15843,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560412,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2028-05-06",
    "was": 1100.0
@@ -15869,7 +15856,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560409,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2028-05-13",
    "was": 1100.0
@@ -15882,7 +15869,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560376,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2028-05-20",
    "was": 1100.0
@@ -15895,7 +15882,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560388,
-   "price": 935.0,
+   "price": 1100.0,
    "slug": "my-discovery-ii",
    "start": "2028-05-27",
    "was": 1100.0
@@ -15908,7 +15895,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560399,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-06-03",
    "was": 1050.0
@@ -15921,7 +15908,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560382,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-06-10",
    "was": 1050.0
@@ -15934,7 +15921,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560383,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-06-17",
    "was": 1050.0
@@ -15947,7 +15934,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560407,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-06-24",
    "was": 1050.0
@@ -15960,7 +15947,7 @@
    "itinerary": "North, Wrecks, Ras Mohamed & Tiran (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560405,
-   "price": 807.5,
+   "price": 950.0,
    "slug": "my-discovery-ii",
    "start": "2028-07-01",
    "was": 950.0
@@ -15973,7 +15960,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560396,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-07-08",
    "was": 1050.0
@@ -15986,7 +15973,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560406,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-07-15",
    "was": 1050.0
@@ -15999,7 +15986,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560379,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-07-22",
    "was": 1050.0
@@ -16012,7 +15999,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560401,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-07-29",
    "was": 1050.0
@@ -16025,7 +16012,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560413,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-08-05",
    "was": 1050.0
@@ -16038,7 +16025,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560391,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-08-12",
    "was": 1050.0
@@ -16051,7 +16038,7 @@
    "itinerary": "Northern Wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560390,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-08-19",
    "was": 1050.0
@@ -16064,7 +16051,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 nights",
    "nights": 7,
    "padi_id": 1560400,
-   "price": 892.5,
+   "price": 1050.0,
    "slug": "my-discovery-ii",
    "start": "2028-08-26",
    "was": 1050.0
@@ -16265,17 +16252,17 @@
    "was": 2250.0
   },
   "dune-longara::2026-12-26": {
-   "availability": 8,
+   "availability": 4,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2027-01-02",
    "itinerary": "Mixed South Daedalus Rocky Zabargad (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1554494,
-   "price": 1450.0,
+   "price": 1350.0,
    "slug": "dune-longara",
    "start": "2026-12-26",
-   "was": 1650.0
+   "was": 1550.0
   },
   "dune-longara::2027-02-06": {
    "availability": 30,
@@ -16291,7 +16278,7 @@
    "was": 1600.0
   },
   "dune-longara::2027-03-06": {
-   "availability": 30,
+   "availability": 28,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2027-03-20",
@@ -16317,7 +16304,7 @@
    "was": 1600.0
   },
   "dune-longara::2027-03-27": {
-   "availability": 24,
+   "availability": 22,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2027-04-03",
@@ -16408,7 +16395,7 @@
    "was": 1700.0
   },
   "dune-longara::2027-05-15": {
-   "availability": 17,
+   "availability": 15,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2027-05-22",
@@ -16460,17 +16447,17 @@
    "was": 1600.0
   },
   "dune-longara::2027-06-12": {
-   "availability": 13,
+   "availability": 14,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2027-06-19",
    "itinerary": "Golden Triangle (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1554524,
-   "price": 1190.0,
+   "price": 1120.0,
    "slug": "dune-longara",
    "start": "2027-06-12",
-   "was": 1700.0
+   "was": 1600.0
   },
   "dune-longara::2027-06-19": {
    "availability": 30,
@@ -16538,7 +16525,7 @@
    "was": 1500.0
   },
   "dune-longara::2027-08-07": {
-   "availability": 29,
+   "availability": 30,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2027-08-14",
@@ -16551,7 +16538,7 @@
    "was": 1500.0
   },
   "dune-longara::2027-08-14": {
-   "availability": 25,
+   "availability": 23,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2027-08-21",
@@ -16694,7 +16681,7 @@
    "was": 1650.0
   },
   "dune-longara::2027-10-30": {
-   "availability": 28,
+   "availability": 25,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2027-11-06",
@@ -16720,7 +16707,7 @@
    "was": 1600.0
   },
   "dune-longara::2027-11-13": {
-   "availability": 15,
+   "availability": 13,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2027-11-20",
@@ -16811,7 +16798,7 @@
    "was": 2500.0
   },
   "dune-longara::2028-03-04": {
-   "availability": 0,
+   "availability": 30,
    "boat": "dune-longara",
    "currency": "EUR",
    "end": "2028-03-11",
@@ -17357,7 +17344,7 @@
    "was": 1600.0
   },
   "dune-silky::2026-12-05": {
-   "availability": 5,
+   "availability": 7,
    "boat": "dune-silky",
    "currency": "EUR",
    "end": "2026-12-12",
@@ -17461,7 +17448,7 @@
    "was": 2750.0
   },
   "dune-silky::2027-03-13": {
-   "availability": 22,
+   "availability": 20,
    "boat": "dune-silky",
    "currency": "EUR",
    "end": "2027-03-20",
@@ -17682,7 +17669,7 @@
    "was": 1500.0
   },
   "dune-silky::2027-07-17": {
-   "availability": 18,
+   "availability": 20,
    "boat": "dune-silky",
    "currency": "EUR",
    "end": "2027-07-31",
@@ -17916,7 +17903,7 @@
    "was": 1400.0
   },
   "dune-silky::2027-12-04": {
-   "availability": 0,
+   "availability": 26,
    "boat": "dune-silky",
    "currency": "EUR",
    "end": "2027-12-11",
@@ -18735,7 +18722,7 @@
    "was": 1150.0
   },
   "dune-titan::2027-05-29": {
-   "availability": 24,
+   "availability": 28,
    "boat": "dune-titan",
    "currency": "EUR",
    "end": "2027-06-05",
@@ -18930,20 +18917,20 @@
    "was": 1100.0
   },
   "dune-titan::2027-10-09": {
-   "availability": 6,
+   "availability": 0,
    "boat": "dune-titan",
    "currency": "EUR",
    "end": "2027-10-16",
    "itinerary": "North Dahab Tiran (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1555295,
-   "price": 868.0,
+   "price": 840.0,
    "slug": "dune-titan",
    "start": "2027-10-09",
-   "was": 1240.0
+   "was": 1200.0
   },
   "dune-titan::2027-10-16": {
-   "availability": 20,
+   "availability": 0,
    "boat": "dune-titan",
    "currency": "EUR",
    "end": "2027-10-23",
@@ -18995,7 +18982,7 @@
    "was": 1250.0
   },
   "dune-titan::2027-11-13": {
-   "availability": 30,
+   "availability": 27,
    "boat": "dune-titan",
    "currency": "EUR",
    "end": "2027-11-20",
@@ -19710,7 +19697,7 @@
    "was": 1100.0
   },
   "emperor-asmaa::2027-01-15": {
-   "availability": 17,
+   "availability": 15,
    "boat": "emperor-asmaa",
    "currency": "EUR",
    "end": "2027-01-22",
@@ -19736,7 +19723,7 @@
    "was": 1200.0
   },
   "emperor-asmaa::2027-01-29": {
-   "availability": 10,
+   "availability": 9,
    "boat": "emperor-asmaa",
    "currency": "EUR",
    "end": "2027-02-05",
@@ -19814,7 +19801,7 @@
    "was": 1150.0
   },
   "emperor-asmaa::2027-03-12": {
-   "availability": 16,
+   "availability": 14,
    "boat": "emperor-asmaa",
    "currency": "EUR",
    "end": "2027-03-19",
@@ -20152,7 +20139,7 @@
    "was": 1350.0
   },
   "emperor-asmaa::2027-09-25": {
-   "availability": 18,
+   "availability": 16,
    "boat": "emperor-asmaa",
    "currency": "EUR",
    "end": "2027-10-02",
@@ -20178,7 +20165,7 @@
    "was": 1450.0
   },
   "emperor-asmaa::2027-10-09": {
-   "availability": 8,
+   "availability": 16,
    "boat": "emperor-asmaa",
    "currency": "EUR",
    "end": "2027-10-16",
@@ -20204,7 +20191,7 @@
    "was": 1400.0
   },
   "emperor-asmaa::2027-10-23": {
-   "availability": 16,
+   "availability": 14,
    "boat": "emperor-asmaa",
    "currency": "EUR",
    "end": "2027-10-30",
@@ -20243,7 +20230,7 @@
    "was": 1400.0
   },
   "emperor-asmaa::2027-11-13": {
-   "availability": 10,
+   "availability": 0,
    "boat": "emperor-asmaa",
    "currency": "EUR",
    "end": "2027-11-20",
@@ -20854,7 +20841,7 @@
    "was": 1300.0
   },
   "emperor-elite::2026-12-31": {
-   "availability": 22,
+   "availability": 20,
    "boat": "emperor-elite",
    "currency": "EUR",
    "end": "2027-01-07",
@@ -20932,7 +20919,7 @@
    "was": 1400.0
   },
   "emperor-elite::2027-03-25": {
-   "availability": 20,
+   "availability": 19,
    "boat": "emperor-elite",
    "currency": "EUR",
    "end": "2027-04-01",
@@ -21010,7 +20997,7 @@
    "was": 1600.0
   },
   "emperor-elite::2027-05-06": {
-   "availability": 18,
+   "availability": 19,
    "boat": "emperor-elite",
    "currency": "EUR",
    "end": "2027-05-13",
@@ -24923,7 +24910,7 @@
    "was": 760.0
   },
   "freedom-iv::2026-12-28": {
-   "availability": 7,
+   "availability": 5,
    "boat": "freedom-iv",
    "currency": "EUR",
    "end": "2027-01-01",
@@ -24975,14 +24962,14 @@
    "was": 1400.0
   },
   "ghazala-adventure::2026-12-14": {
-   "availability": 3,
+   "availability": 2,
    "boat": "ghazala-adventure",
    "currency": "EUR",
    "end": "2026-12-21",
    "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
    "nights": 7,
    "padi_id": 1544353,
-   "price": 1144.0,
+   "price": 1300.0,
    "slug": "ghazala-adventure",
    "start": "2026-12-14",
    "was": 1300.0
@@ -25008,20 +24995,20 @@
    "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
    "nights": 7,
    "padi_id": 1544355,
-   "price": 1196.0,
+   "price": 1300.0,
    "slug": "ghazala-adventure",
    "start": "2026-12-28",
    "was": 1300.0
   },
   "ghazala-adventure::2027-01-04": {
-   "availability": 19,
+   "availability": 17,
    "boat": "ghazala-adventure",
    "currency": "EUR",
    "end": "2027-01-11",
    "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
    "nights": 7,
    "padi_id": 1545950,
-   "price": 1172.0,
+   "price": 1465.0,
    "slug": "ghazala-adventure",
    "start": "2027-01-04",
    "was": 1465.0
@@ -25034,7 +25021,7 @@
    "itinerary": "North & Safaga Area (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1544848,
-   "price": 1184.0,
+   "price": 1480.0,
    "slug": "ghazala-adventure",
    "start": "2027-02-22",
    "was": 1480.0
@@ -25047,7 +25034,7 @@
    "itinerary": "North - Tiran & Dahab ( Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1544847,
-   "price": 1245.0,
+   "price": 1500.0,
    "slug": "ghazala-adventure",
    "start": "2027-03-01",
    "was": 1500.0
@@ -25060,20 +25047,20 @@
    "itinerary": "North & Safaga Area (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1545951,
-   "price": 1228.4,
+   "price": 1480.0,
    "slug": "ghazala-adventure",
    "start": "2027-03-08",
    "was": 1480.0
   },
   "ghazala-adventure::2027-03-15": {
-   "availability": 24,
+   "availability": 23,
    "boat": "ghazala-adventure",
    "currency": "EUR",
    "end": "2027-03-22",
    "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
    "nights": 7,
    "padi_id": 1556144,
-   "price": 1215.95,
+   "price": 1465.0,
    "slug": "ghazala-adventure",
    "start": "2027-03-15",
    "was": 1465.0
@@ -25086,7 +25073,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556149,
-   "price": 1303.1,
+   "price": 1570.0,
    "slug": "ghazala-adventure",
    "start": "2027-03-22",
    "was": 1570.0
@@ -25099,7 +25086,7 @@
    "itinerary": "North & Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556147,
-   "price": 1245.0,
+   "price": 1500.0,
    "slug": "ghazala-adventure",
    "start": "2027-03-29",
    "was": 1500.0
@@ -25112,7 +25099,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1556143,
-   "price": 1413.0,
+   "price": 1570.0,
    "slug": "ghazala-adventure",
    "start": "2027-04-05",
    "was": 1570.0
@@ -25151,7 +25138,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556151,
-   "price": 1413.0,
+   "price": 1570.0,
    "slug": "ghazala-adventure",
    "start": "2027-04-26",
    "was": 1570.0
@@ -25294,7 +25281,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556163,
-   "price": 1381.6,
+   "price": 1570.0,
    "slug": "ghazala-adventure",
    "start": "2027-07-12",
    "was": 1570.0
@@ -25326,27 +25313,27 @@
    "was": 1465.0
   },
   "ghazala-adventure::2027-08-02": {
-   "availability": 7,
+   "availability": 5,
    "boat": "ghazala-adventure",
    "currency": "EUR",
    "end": "2027-08-09",
    "itinerary": "North - Tiran & Dahab ( Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556154,
-   "price": 1350.0,
+   "price": 1500.0,
    "slug": "ghazala-adventure",
    "start": "2027-08-02",
    "was": 1500.0
   },
   "ghazala-adventure::2027-08-09": {
-   "availability": 9,
+   "availability": 7,
    "boat": "ghazala-adventure",
    "currency": "EUR",
    "end": "2027-08-16",
    "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
    "nights": 7,
    "padi_id": 1556168,
-   "price": 1318.5,
+   "price": 1465.0,
    "slug": "ghazala-adventure",
    "start": "2027-08-09",
    "was": 1465.0
@@ -25359,7 +25346,7 @@
    "itinerary": "North - Tiran & Dahab ( Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556171,
-   "price": 1318.5,
+   "price": 1465.0,
    "slug": "ghazala-adventure",
    "start": "2027-08-16",
    "was": 1465.0
@@ -25372,7 +25359,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556173,
-   "price": 1413.0,
+   "price": 1570.0,
    "slug": "ghazala-adventure",
    "start": "2027-08-23",
    "was": 1570.0
@@ -25385,7 +25372,7 @@
    "itinerary": "North & Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556159,
-   "price": 1200.0,
+   "price": 1500.0,
    "slug": "ghazala-adventure",
    "start": "2027-08-30",
    "was": 1500.0
@@ -25567,7 +25554,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556174,
-   "price": 1334.5,
+   "price": 1570.0,
    "slug": "ghazala-adventure",
    "start": "2027-12-06",
    "was": 1570.0
@@ -25580,7 +25567,7 @@
    "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
    "nights": 7,
    "padi_id": 1556175,
-   "price": 1245.25,
+   "price": 1465.0,
    "slug": "ghazala-adventure",
    "start": "2027-12-13",
    "was": 1465.0
@@ -25593,7 +25580,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556177,
-   "price": 1334.5,
+   "price": 1570.0,
    "slug": "ghazala-adventure",
    "start": "2027-12-20",
    "was": 1570.0
@@ -25606,7 +25593,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556181,
-   "price": 1334.5,
+   "price": 1570.0,
    "slug": "ghazala-adventure",
    "start": "2027-12-27",
    "was": 1570.0
@@ -25632,7 +25619,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1541642,
-   "price": 1190.0,
+   "price": 1400.0,
    "slug": "ghazala-explorer",
    "start": "2026-12-07",
    "was": 1400.0
@@ -25645,7 +25632,7 @@
    "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
    "nights": 7,
    "padi_id": 1541643,
-   "price": 1144.0,
+   "price": 1300.0,
    "slug": "ghazala-explorer",
    "start": "2026-12-14",
    "was": 1300.0
@@ -25658,7 +25645,7 @@
    "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
    "nights": 7,
    "padi_id": 1541644,
-   "price": 1105.0,
+   "price": 1300.0,
    "slug": "ghazala-explorer",
    "start": "2026-12-21",
    "was": 1300.0
@@ -25677,14 +25664,14 @@
    "was": 1350.0
   },
   "ghazala-explorer::2027-01-04": {
-   "availability": 21,
+   "availability": 16,
    "boat": "ghazala-explorer",
    "currency": "EUR",
    "end": "2027-01-11",
    "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
    "nights": 7,
    "padi_id": 1556088,
-   "price": 1172.0,
+   "price": 1465.0,
    "slug": "ghazala-explorer",
    "start": "2027-01-04",
    "was": 1465.0
@@ -25697,7 +25684,7 @@
    "itinerary": "North & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556090,
-   "price": 1184.0,
+   "price": 1480.0,
    "slug": "ghazala-explorer",
    "start": "2027-02-22",
    "was": 1480.0
@@ -25710,7 +25697,7 @@
    "itinerary": "North & Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556086,
-   "price": 1245.0,
+   "price": 1500.0,
    "slug": "ghazala-explorer",
    "start": "2027-03-01",
    "was": 1500.0
@@ -25723,7 +25710,7 @@
    "itinerary": "North & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556096,
-   "price": 1228.4,
+   "price": 1480.0,
    "slug": "ghazala-explorer",
    "start": "2027-03-08",
    "was": 1480.0
@@ -25736,7 +25723,7 @@
    "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
    "nights": 7,
    "padi_id": 1556093,
-   "price": 1215.95,
+   "price": 1465.0,
    "slug": "ghazala-explorer",
    "start": "2027-03-15",
    "was": 1465.0
@@ -25749,7 +25736,7 @@
    "itinerary": "Get Wrecked (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556094,
-   "price": 1215.95,
+   "price": 1465.0,
    "slug": "ghazala-explorer",
    "start": "2027-03-22",
    "was": 1465.0
@@ -25762,7 +25749,7 @@
    "itinerary": "North & Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556089,
-   "price": 1245.0,
+   "price": 1500.0,
    "slug": "ghazala-explorer",
    "start": "2027-03-29",
    "was": 1500.0
@@ -25775,7 +25762,7 @@
    "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
    "nights": 7,
    "padi_id": 1556087,
-   "price": 1318.5,
+   "price": 1465.0,
    "slug": "ghazala-explorer",
    "start": "2027-04-05",
    "was": 1465.0
@@ -25788,7 +25775,7 @@
    "itinerary": "North - Tiran & Dahab ( Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556095,
-   "price": 1350.0,
+   "price": 1500.0,
    "slug": "ghazala-explorer",
    "start": "2027-04-12",
    "was": 1500.0
@@ -25801,20 +25788,20 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556091,
-   "price": 1413.0,
+   "price": 1570.0,
    "slug": "ghazala-explorer",
    "start": "2027-04-19",
    "was": 1570.0
   },
   "ghazala-explorer::2027-04-26": {
-   "availability": 12,
+   "availability": 0,
    "boat": "ghazala-explorer",
    "currency": "EUR",
    "end": "2027-05-03",
    "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
    "nights": 7,
    "padi_id": 1556092,
-   "price": 1318.5,
+   "price": 1465.0,
    "slug": "ghazala-explorer",
    "start": "2027-04-26",
    "was": 1465.0
@@ -25983,7 +25970,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Port Ghalib - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556111,
-   "price": 1256.0,
+   "price": 1570.0,
    "slug": "ghazala-explorer",
    "start": "2027-07-26",
    "was": 1570.0
@@ -26002,27 +25989,27 @@
    "was": 1465.0
   },
   "ghazala-explorer::2027-08-09": {
-   "availability": 13,
+   "availability": 15,
    "boat": "ghazala-explorer",
    "currency": "EUR",
    "end": "2027-08-16",
    "itinerary": "Get Wrecked (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556114,
-   "price": 1318.5,
+   "price": 1465.0,
    "slug": "ghazala-explorer",
    "start": "2027-08-09",
    "was": 1465.0
   },
   "ghazala-explorer::2027-08-16": {
-   "availability": 17,
+   "availability": 10,
    "boat": "ghazala-explorer",
    "currency": "EUR",
    "end": "2027-08-23",
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556113,
-   "price": 1256.0,
+   "price": 1570.0,
    "slug": "ghazala-explorer",
    "start": "2027-08-16",
    "was": 1570.0
@@ -26035,7 +26022,7 @@
    "itinerary": "North & Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556110,
-   "price": 1200.0,
+   "price": 1500.0,
    "slug": "ghazala-explorer",
    "start": "2027-08-23",
    "was": 1500.0
@@ -26048,7 +26035,7 @@
    "itinerary": "North & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556112,
-   "price": 1184.0,
+   "price": 1480.0,
    "slug": "ghazala-explorer",
    "start": "2027-08-30",
    "was": 1480.0
@@ -26087,7 +26074,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556116,
-   "price": 1334.5,
+   "price": 1570.0,
    "slug": "ghazala-explorer",
    "start": "2027-09-20",
    "was": 1570.0
@@ -26217,7 +26204,7 @@
    "itinerary": "North & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556130,
-   "price": 1258.0,
+   "price": 1480.0,
    "slug": "ghazala-explorer",
    "start": "2027-11-29",
    "was": 1480.0
@@ -26230,7 +26217,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556129,
-   "price": 1334.5,
+   "price": 1570.0,
    "slug": "ghazala-explorer",
    "start": "2027-12-06",
    "was": 1570.0
@@ -26243,7 +26230,7 @@
    "itinerary": "North: Wrecks & Reefs (Hurghada - Hurghada) 7 Night",
    "nights": 7,
    "padi_id": 1556128,
-   "price": 1245.25,
+   "price": 1465.0,
    "slug": "ghazala-explorer",
    "start": "2027-12-13",
    "was": 1465.0
@@ -26256,7 +26243,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556125,
-   "price": 1334.5,
+   "price": 1570.0,
    "slug": "ghazala-explorer",
    "start": "2027-12-20",
    "was": 1570.0
@@ -26269,7 +26256,7 @@
    "itinerary": "North - Tiran & Dahab ( Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1556123,
-   "price": 1275.0,
+   "price": 1500.0,
    "slug": "ghazala-explorer",
    "start": "2027-12-27",
    "was": 1500.0
@@ -26295,7 +26282,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1548969,
-   "price": 1200.0,
+   "price": 1500.0,
    "slug": "my-grand-discovery",
    "start": "2026-12-05",
    "was": 1500.0
@@ -26308,7 +26295,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1548970,
-   "price": 1200.0,
+   "price": 1500.0,
    "slug": "my-grand-discovery",
    "start": "2026-12-12",
    "was": 1500.0
@@ -26321,20 +26308,20 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1548971,
-   "price": 980.0,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2026-12-19",
    "was": 1225.0
   },
   "grand-discovery::2026-12-26": {
-   "availability": 0,
+   "availability": 2,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-01-02",
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1548972,
-   "price": 1000.0,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2026-12-26",
    "was": 1250.0
@@ -26347,7 +26334,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550999,
-   "price": 980.0,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2027-01-02",
    "was": 1225.0
@@ -26360,20 +26347,20 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551011,
-   "price": 1000.0,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-01-09",
    "was": 1250.0
   },
   "grand-discovery::2027-01-16": {
-   "availability": 21,
+   "availability": 24,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-01-23",
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1551012,
-   "price": 980.0,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2027-01-16",
    "was": 1225.0
@@ -26386,7 +26373,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551001,
-   "price": 1000.0,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-01-23",
    "was": 1250.0
@@ -26399,20 +26386,20 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1551004,
-   "price": 980.0,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2027-01-30",
    "was": 1225.0
   },
   "grand-discovery::2027-02-06": {
-   "availability": 25,
+   "availability": 23,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-02-13",
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551000,
-   "price": 1000.0,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-02-06",
    "was": 1250.0
@@ -26425,7 +26412,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551007,
-   "price": 1000.0,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-02-13",
    "was": 1250.0
@@ -26438,7 +26425,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551008,
-   "price": 1000.0,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-02-20",
    "was": 1250.0
@@ -26451,7 +26438,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551009,
-   "price": 1000.0,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-02-27",
    "was": 1250.0
@@ -26464,7 +26451,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551010,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-03-06",
    "was": 1250.0
@@ -26477,7 +26464,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1551006,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2027-03-13",
    "was": 1225.0
@@ -26490,7 +26477,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551005,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-03-20",
    "was": 1250.0
@@ -26503,20 +26490,20 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551002,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-03-27",
    "was": 1250.0
   },
   "grand-discovery::2027-04-03": {
-   "availability": 33,
+   "availability": 28,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-04-10",
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1551003,
-   "price": 1083.75,
+   "price": 1275.0,
    "slug": "my-grand-discovery",
    "start": "2027-04-03",
    "was": 1275.0
@@ -26529,7 +26516,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550996,
-   "price": 1105.0,
+   "price": 1300.0,
    "slug": "my-grand-discovery",
    "start": "2027-04-10",
    "was": 1300.0
@@ -26542,20 +26529,20 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1550997,
-   "price": 1105.0,
+   "price": 1300.0,
    "slug": "my-grand-discovery",
    "start": "2027-04-17",
    "was": 1300.0
   },
   "grand-discovery::2027-04-24": {
-   "availability": 35,
+   "availability": 36,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-05-01",
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1550998,
-   "price": 1083.75,
+   "price": 1275.0,
    "slug": "my-grand-discovery",
    "start": "2027-04-24",
    "was": 1275.0
@@ -26568,20 +26555,20 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551026,
-   "price": 1105.0,
+   "price": 1300.0,
    "slug": "my-grand-discovery",
    "start": "2027-05-01",
    "was": 1300.0
   },
   "grand-discovery::2027-05-08": {
-   "availability": 27,
+   "availability": 25,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-05-15",
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551013,
-   "price": 1105.0,
+   "price": 1300.0,
    "slug": "my-grand-discovery",
    "start": "2027-05-08",
    "was": 1300.0
@@ -26594,7 +26581,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1551019,
-   "price": 1083.75,
+   "price": 1275.0,
    "slug": "my-grand-discovery",
    "start": "2027-05-15",
    "was": 1275.0
@@ -26607,7 +26594,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551020,
-   "price": 1105.0,
+   "price": 1300.0,
    "slug": "my-grand-discovery",
    "start": "2027-05-22",
    "was": 1300.0
@@ -26620,33 +26607,33 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551021,
-   "price": 1105.0,
+   "price": 1300.0,
    "slug": "my-grand-discovery",
    "start": "2027-05-29",
    "was": 1300.0
   },
   "grand-discovery::2027-06-05": {
-   "availability": 30,
+   "availability": 29,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-06-12",
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1551022,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2027-06-05",
    "was": 1225.0
   },
   "grand-discovery::2027-06-12": {
-   "availability": 24,
+   "availability": 22,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-06-19",
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551025,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-06-12",
    "was": 1250.0
@@ -26659,7 +26646,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551045,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-06-19",
    "was": 1250.0
@@ -26672,7 +26659,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1551046,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2027-06-26",
    "was": 1225.0
@@ -26685,7 +26672,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551047,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-07-03",
    "was": 1250.0
@@ -26698,20 +26685,20 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551017,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-07-10",
    "was": 1250.0
   },
   "grand-discovery::2027-07-17": {
-   "availability": 36,
+   "availability": 24,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-07-24",
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1551018,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2027-07-17",
    "was": 1225.0
@@ -26724,33 +26711,33 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551037,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-07-24",
    "was": 1250.0
   },
   "grand-discovery::2027-07-31": {
-   "availability": 13,
+   "availability": 15,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-08-07",
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551038,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-07-31",
    "was": 1250.0
   },
   "grand-discovery::2027-08-07": {
-   "availability": 28,
+   "availability": 32,
    "boat": "grand-discovery",
    "currency": "EUR",
    "end": "2027-08-14",
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1551039,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2027-08-07",
    "was": 1225.0
@@ -26763,7 +26750,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551027,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-08-14",
    "was": 1250.0
@@ -26776,7 +26763,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551028,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-08-21",
    "was": 1250.0
@@ -26789,7 +26776,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1551014,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2027-08-28",
    "was": 1225.0
@@ -26971,7 +26958,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551033,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-12-04",
    "was": 1250.0
@@ -26984,7 +26971,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551034,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-12-11",
    "was": 1250.0
@@ -26997,7 +26984,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1551035,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2027-12-18",
    "was": 1225.0
@@ -27010,7 +26997,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1551036,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2027-12-25",
    "was": 1250.0
@@ -27023,7 +27010,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560469,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2028-01-01",
    "was": 1225.0
@@ -27036,7 +27023,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560478,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-01-08",
    "was": 1250.0
@@ -27049,7 +27036,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560466,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2028-01-15",
    "was": 1225.0
@@ -27062,7 +27049,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560471,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-01-22",
    "was": 1250.0
@@ -27075,7 +27062,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560467,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2028-01-29",
    "was": 1225.0
@@ -27088,7 +27075,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560482,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-02-05",
    "was": 1250.0
@@ -27101,7 +27088,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560481,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-02-12",
    "was": 1250.0
@@ -27114,7 +27101,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560475,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-02-19",
    "was": 1250.0
@@ -27127,7 +27114,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560484,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-02-26",
    "was": 1250.0
@@ -27140,7 +27127,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560470,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-03-04",
    "was": 1250.0
@@ -27153,7 +27140,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560468,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2028-03-11",
    "was": 1225.0
@@ -27166,7 +27153,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560488,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-03-18",
    "was": 1250.0
@@ -27179,7 +27166,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560476,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-03-25",
    "was": 1250.0
@@ -27192,7 +27179,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560477,
-   "price": 1083.75,
+   "price": 1275.0,
    "slug": "my-grand-discovery",
    "start": "2028-04-01",
    "was": 1275.0
@@ -27205,7 +27192,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560485,
-   "price": 1105.0,
+   "price": 1300.0,
    "slug": "my-grand-discovery",
    "start": "2028-04-08",
    "was": 1300.0
@@ -27218,7 +27205,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560472,
-   "price": 1105.0,
+   "price": 1300.0,
    "slug": "my-grand-discovery",
    "start": "2028-04-15",
    "was": 1300.0
@@ -27231,7 +27218,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560474,
-   "price": 1083.75,
+   "price": 1275.0,
    "slug": "my-grand-discovery",
    "start": "2028-04-22",
    "was": 1275.0
@@ -27244,7 +27231,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560490,
-   "price": 1105.0,
+   "price": 1300.0,
    "slug": "my-grand-discovery",
    "start": "2028-04-29",
    "was": 1300.0
@@ -27257,7 +27244,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560479,
-   "price": 1105.0,
+   "price": 1300.0,
    "slug": "my-grand-discovery",
    "start": "2028-05-06",
    "was": 1300.0
@@ -27270,7 +27257,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560473,
-   "price": 1083.75,
+   "price": 1275.0,
    "slug": "my-grand-discovery",
    "start": "2028-05-13",
    "was": 1275.0
@@ -27283,7 +27270,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560507,
-   "price": 1105.0,
+   "price": 1300.0,
    "slug": "my-grand-discovery",
    "start": "2028-05-20",
    "was": 1300.0
@@ -27296,7 +27283,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560480,
-   "price": 1105.0,
+   "price": 1300.0,
    "slug": "my-grand-discovery",
    "start": "2028-05-27",
    "was": 1300.0
@@ -27309,7 +27296,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560483,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2028-06-03",
    "was": 1225.0
@@ -27322,7 +27309,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560491,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-06-10",
    "was": 1250.0
@@ -27335,7 +27322,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560486,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-06-17",
    "was": 1250.0
@@ -27348,7 +27335,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560487,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2028-06-24",
    "was": 1225.0
@@ -27361,7 +27348,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560501,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-07-01",
    "was": 1250.0
@@ -27374,7 +27361,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560499,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-07-08",
    "was": 1250.0
@@ -27387,7 +27374,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560493,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2028-07-15",
    "was": 1225.0
@@ -27400,7 +27387,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560492,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-07-22",
    "was": 1250.0
@@ -27413,7 +27400,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560497,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-07-29",
    "was": 1250.0
@@ -27426,7 +27413,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560509,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2028-08-05",
    "was": 1225.0
@@ -27439,7 +27426,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560498,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-08-12",
    "was": 1250.0
@@ -27452,7 +27439,7 @@
    "itinerary": "Brothers- Daedalus and Elphinstone (Hurghada- Hurghada) - 7 Nights",
    "nights": 7,
    "padi_id": 1560504,
-   "price": 1062.5,
+   "price": 1250.0,
    "slug": "my-grand-discovery",
    "start": "2028-08-19",
    "was": 1250.0
@@ -27465,7 +27452,7 @@
    "itinerary": "North, wrecks, Ras Mohamed, Tiran, Brothers & Safaga (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1560506,
-   "price": 1041.25,
+   "price": 1225.0,
    "slug": "my-grand-discovery",
    "start": "2028-08-26",
    "was": 1225.0
@@ -29797,21 +29784,8 @@
    "start": "2027-09-23",
    "was": 1349.0
   },
-  "new-sambo::2026-12-01": {
-   "availability": 20,
-   "boat": "new-sambo",
-   "currency": "EUR",
-   "end": "2026-12-02",
-   "itinerary": "Overnight Sataya (Hamata - Hamata) 1 night / 2 days",
-   "nights": 1,
-   "padi_id": 1562098,
-   "price": 250.0,
-   "slug": "new-sambo-safari-boat-2",
-   "start": "2026-12-01",
-   "was": 250.0
-  },
   "new-sambo::2026-12-03": {
-   "availability": 20,
+   "availability": 0,
    "boat": "new-sambo",
    "currency": "EUR",
    "end": "2026-12-04",
@@ -30682,7 +30656,7 @@
    "was": 1520.0
   },
   "odyssey::2027-03-20": {
-   "availability": 20,
+   "availability": 19,
    "boat": "odyssey",
    "currency": "EUR",
    "end": "2027-03-27",
@@ -32476,7 +32450,7 @@
    "was": 2699.0
   },
   "red-sea-aggressor-iv::2026-12-19": {
-   "availability": 0,
+   "availability": 1,
    "boat": "red-sea-aggressor-iv",
    "currency": "USD",
    "end": "2026-12-26",
@@ -32554,7 +32528,7 @@
    "was": 2699.0
   },
   "red-sea-aggressor-iv::2027-03-27": {
-   "availability": 16,
+   "availability": 18,
    "boat": "red-sea-aggressor-iv",
    "currency": "USD",
    "end": "2027-04-03",
@@ -32567,7 +32541,7 @@
    "was": 2699.0
   },
   "red-sea-aggressor-iv::2027-04-03": {
-   "availability": 19,
+   "availability": 18,
    "boat": "red-sea-aggressor-iv",
    "currency": "USD",
    "end": "2027-04-10",
@@ -32632,7 +32606,7 @@
    "was": 2699.0
   },
   "red-sea-aggressor-iv::2027-05-08": {
-   "availability": 24,
+   "availability": 22,
    "boat": "red-sea-aggressor-iv",
    "currency": "USD",
    "end": "2027-05-15",
@@ -32866,7 +32840,7 @@
    "was": 2699.0
   },
   "red-sea-aggressor-iv::2027-09-11": {
-   "availability": 21,
+   "availability": 22,
    "boat": "red-sea-aggressor-iv",
    "currency": "USD",
    "end": "2027-09-18",
@@ -33490,7 +33464,7 @@
    "was": 2799.0
   },
   "red-sea-aggressor-iv::2028-10-07": {
-   "availability": 2,
+   "availability": 0,
    "boat": "red-sea-aggressor-iv",
    "currency": "USD",
    "end": "2028-10-14",
@@ -33503,7 +33477,7 @@
    "was": 2799.0
   },
   "red-sea-aggressor-iv::2028-10-14": {
-   "availability": 24,
+   "availability": 0,
    "boat": "red-sea-aggressor-iv",
    "currency": "USD",
    "end": "2028-10-21",
@@ -33789,7 +33763,7 @@
    "was": 2699.0
   },
   "red-sea-aggressor-v::2026-12-26": {
-   "availability": 12,
+   "availability": 10,
    "boat": "red-sea-aggressor-v",
    "currency": "USD",
    "end": "2027-01-04",
@@ -35057,7 +35031,7 @@
    "itinerary": "North Route (Sharm el Sheikh - Sharm el Sheikh) 7 nights",
    "nights": 7,
    "padi_id": 1533546,
-   "price": 1090.0,
+   "price": 1290.0,
    "slug": "red-sea-blue-force-2",
    "start": "2026-12-05",
    "was": 1290.0
@@ -35070,7 +35044,7 @@
    "itinerary": "Extended North Route (Sharm el Sheikh - Sharm el Sheikh) 7 nights liveabaord + 1 night stay in a 5* hotel",
    "nights": 8,
    "padi_id": 1533547,
-   "price": 1190.0,
+   "price": 1390.0,
    "slug": "red-sea-blue-force-2",
    "start": "2026-12-12",
    "was": 1390.0
@@ -35083,7 +35057,7 @@
    "itinerary": "North Route (Sharm el Sheikh - Sharm el Sheikh) 7 nights",
    "nights": 7,
    "padi_id": 1533548,
-   "price": 990.0,
+   "price": 1290.0,
    "slug": "red-sea-blue-force-2",
    "start": "2026-12-19",
    "was": 1290.0
@@ -36877,7 +36851,7 @@
    "itinerary": "Egypt / Elba reef - Elba borders (Port Ghaib - port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548497,
-   "price": 1439.1,
+   "price": 1599.0,
    "slug": "ms-royal-evolution",
    "start": "2027-02-25",
    "was": 1599.0
@@ -36890,7 +36864,7 @@
    "itinerary": "Egypt / Elba reef - Elba borders (Port Ghaib - port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548506,
-   "price": 1439.1,
+   "price": 1599.0,
    "slug": "ms-royal-evolution",
    "start": "2027-03-04",
    "was": 1599.0
@@ -36903,7 +36877,7 @@
    "itinerary": "Egypt / Elba reef - Elba borders (Port Ghaib - port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548498,
-   "price": 1439.1,
+   "price": 1599.0,
    "slug": "ms-royal-evolution",
    "start": "2027-03-11",
    "was": 1599.0
@@ -36916,7 +36890,7 @@
    "itinerary": "Egypt / Elba reef - Elba borders (Port Ghaib - port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548495,
-   "price": 1439.1,
+   "price": 1599.0,
    "slug": "ms-royal-evolution",
    "start": "2027-03-18",
    "was": 1599.0
@@ -36929,7 +36903,7 @@
    "itinerary": "Egypt / Elba reef - Elba borders (Port Ghaib - port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548496,
-   "price": 1439.1,
+   "price": 1599.0,
    "slug": "ms-royal-evolution",
    "start": "2027-03-25",
    "was": 1599.0
@@ -36942,7 +36916,7 @@
    "itinerary": "Deadalus & Elba Reef - borders (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548505,
-   "price": 1484.1,
+   "price": 1649.0,
    "slug": "ms-royal-evolution",
    "start": "2027-04-01",
    "was": 1649.0
@@ -36955,7 +36929,7 @@
    "itinerary": "Egypt / Elba reef - Elba borders (Port Ghaib - port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548499,
-   "price": 1439.1,
+   "price": 1599.0,
    "slug": "ms-royal-evolution",
    "start": "2027-04-08",
    "was": 1599.0
@@ -36968,7 +36942,7 @@
    "itinerary": "Deadalus & Elba Reef - borders (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548504,
-   "price": 1484.1,
+   "price": 1649.0,
    "slug": "ms-royal-evolution",
    "start": "2027-04-15",
    "was": 1649.0
@@ -36981,7 +36955,7 @@
    "itinerary": "Borthers, Deadalus, Rocky, St.John & Elba Itinerary (Port Ghalib - Port Ghalib) 10 Nights",
    "nights": 10,
    "padi_id": 1548494,
-   "price": 2114.1,
+   "price": 2349.0,
    "slug": "ms-royal-evolution",
    "start": "2027-04-22",
    "was": 2349.0
@@ -36994,7 +36968,7 @@
    "itinerary": "Egypt / Elba reef - Elba borders (Port Ghaib - port Ghalib) 10 nights",
    "nights": 10,
    "padi_id": 1548500,
-   "price": 2114.1,
+   "price": 2349.0,
    "slug": "ms-royal-evolution",
    "start": "2027-05-03",
    "was": 2349.0
@@ -37007,7 +36981,7 @@
    "itinerary": "Deadalus & Elba Reef - borders (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548502,
-   "price": 1484.1,
+   "price": 1649.0,
    "slug": "ms-royal-evolution",
    "start": "2027-05-13",
    "was": 1649.0
@@ -37020,7 +36994,7 @@
    "itinerary": "Deadalus & Elba Reef - borders (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548501,
-   "price": 1484.1,
+   "price": 1649.0,
    "slug": "ms-royal-evolution",
    "start": "2027-05-20",
    "was": 1649.0
@@ -37033,7 +37007,7 @@
    "itinerary": "Borthers, Deadalus, Rocky, St.John & Elba Itinerary (Port Ghalib - Port Ghalib) 10 Nights",
    "nights": 10,
    "padi_id": 1548513,
-   "price": 2114.1,
+   "price": 2349.0,
    "slug": "ms-royal-evolution",
    "start": "2027-05-27",
    "was": 2349.0
@@ -37046,7 +37020,7 @@
    "itinerary": "Brother, Deadalus & Elphinstone (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548510,
-   "price": 1349.1,
+   "price": 1499.0,
    "slug": "ms-royal-evolution",
    "start": "2027-06-10",
    "was": 1499.0
@@ -37059,7 +37033,7 @@
    "itinerary": "Brother, Deadalus & Elphinstone (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548509,
-   "price": 1349.1,
+   "price": 1499.0,
    "slug": "ms-royal-evolution",
    "start": "2027-06-17",
    "was": 1499.0
@@ -37072,7 +37046,7 @@
    "itinerary": "Brother, Deadalus & Elphinstone (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548507,
-   "price": 1349.1,
+   "price": 1499.0,
    "slug": "ms-royal-evolution",
    "start": "2027-06-24",
    "was": 1499.0
@@ -37085,7 +37059,7 @@
    "itinerary": "Brother, Deadalus & Elphinstone (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548512,
-   "price": 1349.1,
+   "price": 1499.0,
    "slug": "ms-royal-evolution",
    "start": "2027-07-01",
    "was": 1499.0
@@ -37098,7 +37072,7 @@
    "itinerary": "Brother, Deadalus & Elphinstone (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548511,
-   "price": 1349.1,
+   "price": 1499.0,
    "slug": "ms-royal-evolution",
    "start": "2027-07-08",
    "was": 1499.0
@@ -37111,7 +37085,7 @@
    "itinerary": "Brother, Deadalus & Elphinstone (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548516,
-   "price": 1349.1,
+   "price": 1499.0,
    "slug": "ms-royal-evolution",
    "start": "2027-07-15",
    "was": 1499.0
@@ -37124,7 +37098,7 @@
    "itinerary": "Special wreck (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1548508,
-   "price": 1304.1,
+   "price": 1449.0,
    "slug": "ms-royal-evolution",
    "start": "2027-08-12",
    "was": 1449.0
@@ -37137,7 +37111,7 @@
    "itinerary": "Special wreck (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1548514,
-   "price": 1304.1,
+   "price": 1449.0,
    "slug": "ms-royal-evolution",
    "start": "2027-08-19",
    "was": 1449.0
@@ -37150,7 +37124,7 @@
    "itinerary": "Special wreck (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1548515,
-   "price": 1304.1,
+   "price": 1449.0,
    "slug": "ms-royal-evolution",
    "start": "2027-08-26",
    "was": 1449.0
@@ -37163,7 +37137,7 @@
    "itinerary": "Special wreck (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1548528,
-   "price": 1304.1,
+   "price": 1449.0,
    "slug": "ms-royal-evolution",
    "start": "2027-09-02",
    "was": 1449.0
@@ -37176,7 +37150,7 @@
    "itinerary": "Special wreck (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1548527,
-   "price": 1304.1,
+   "price": 1449.0,
    "slug": "ms-royal-evolution",
    "start": "2027-09-09",
    "was": 1449.0
@@ -37189,7 +37163,7 @@
    "itinerary": "Special wreck (Hurghada - port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548530,
-   "price": 1304.1,
+   "price": 1449.0,
    "slug": "ms-royal-evolution",
    "start": "2027-09-16",
    "was": 1449.0
@@ -37202,7 +37176,7 @@
    "itinerary": "Deadalus & Elba Reef - borders (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548521,
-   "price": 1484.1,
+   "price": 1649.0,
    "slug": "ms-royal-evolution",
    "start": "2027-09-23",
    "was": 1649.0
@@ -37215,7 +37189,7 @@
    "itinerary": "Egypt / Elba reef - Elba borders (Port Ghaib - port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548520,
-   "price": 1439.1,
+   "price": 1599.0,
    "slug": "ms-royal-evolution",
    "start": "2027-09-30",
    "was": 1599.0
@@ -37228,7 +37202,7 @@
    "itinerary": "Egypt / Elba reef - Elba borders (Port Ghaib - port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548522,
-   "price": 1439.1,
+   "price": 1599.0,
    "slug": "ms-royal-evolution",
    "start": "2027-10-07",
    "was": 1599.0
@@ -37241,7 +37215,7 @@
    "itinerary": "Deadalus & Elba Reef - borders (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548523,
-   "price": 1484.1,
+   "price": 1649.0,
    "slug": "ms-royal-evolution",
    "start": "2027-10-14",
    "was": 1649.0
@@ -37254,7 +37228,7 @@
    "itinerary": "Egypt / Elba reef - Elba borders (Port Ghaib - port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548529,
-   "price": 1439.1,
+   "price": 1599.0,
    "slug": "ms-royal-evolution",
    "start": "2027-10-21",
    "was": 1599.0
@@ -37267,7 +37241,7 @@
    "itinerary": "Deadalus & Elba Reef - borders (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548517,
-   "price": 1484.1,
+   "price": 1649.0,
    "slug": "ms-royal-evolution",
    "start": "2027-10-28",
    "was": 1649.0
@@ -37280,7 +37254,7 @@
    "itinerary": "Egypt / Elba reef - Elba borders (Port Ghaib - port Ghalib) 7 nights",
    "nights": 7,
    "padi_id": 1548519,
-   "price": 1439.1,
+   "price": 1599.0,
    "slug": "ms-royal-evolution",
    "start": "2027-11-04",
    "was": 1599.0
@@ -37293,7 +37267,7 @@
    "itinerary": "Deadalus & Elba Reef - borders (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548518,
-   "price": 1484.1,
+   "price": 1649.0,
    "slug": "ms-royal-evolution",
    "start": "2027-11-11",
    "was": 1649.0
@@ -37306,7 +37280,7 @@
    "itinerary": "Deadalus & Elba Reef - borders (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548524,
-   "price": 1484.1,
+   "price": 1649.0,
    "slug": "ms-royal-evolution",
    "start": "2027-11-18",
    "was": 1649.0
@@ -37319,7 +37293,7 @@
    "itinerary": "Deadalus & Elba Reef - borders (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548531,
-   "price": 1484.1,
+   "price": 1649.0,
    "slug": "ms-royal-evolution",
    "start": "2027-11-25",
    "was": 1649.0
@@ -37332,7 +37306,7 @@
    "itinerary": "Deadalus & Elba Reef - borders (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548525,
-   "price": 1484.1,
+   "price": 1649.0,
    "slug": "ms-royal-evolution",
    "start": "2027-12-02",
    "was": 1649.0
@@ -37345,7 +37319,7 @@
    "itinerary": "Deadalus & Elba Reef - borders (Port Ghalib - Port Ghalib) 7 Nights",
    "nights": 7,
    "padi_id": 1548526,
-   "price": 1484.1,
+   "price": 1649.0,
    "slug": "ms-royal-evolution",
    "start": "2027-12-26",
    "was": 1649.0
@@ -38515,20 +38489,20 @@
    "itinerary": "\ud83d\udc49 PADI COURSES  Training Safari \ud83d\udca5 \"Dive, Learn,Live On board\"\u2013 Dolphin House and Abu Nahas\" (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1537410,
-   "price": 660.0,
+   "price": 1100.0,
    "slug": "serenity",
    "start": "2026-12-05",
    "was": 1100.0
   },
   "serenity::2026-12-12": {
-   "availability": 7,
+   "availability": 10,
    "boat": "serenity",
    "currency": "EUR",
    "end": "2026-12-19",
    "itinerary": "\ud83d\udc49 PADI COURSES  Training Safari \ud83d\udca5 \"Dive, Learn,Live On board\"\u2013 Dolphin House and Abu Nahas\" (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1537409,
-   "price": 660.0,
+   "price": 1100.0,
    "slug": "serenity",
    "start": "2026-12-12",
    "was": 1100.0
@@ -38547,14 +38521,14 @@
    "was": 1250.0
   },
   "serenity::2026-12-26": {
-   "availability": 8,
+   "availability": 10,
    "boat": "serenity",
    "currency": "EUR",
    "end": "2027-01-02",
    "itinerary": "Safaga & Hurghada (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1537412,
-   "price": 845.0,
+   "price": 1300.0,
    "slug": "serenity",
    "start": "2026-12-26",
    "was": 1300.0
@@ -38567,7 +38541,7 @@
    "itinerary": "North & Wrecks (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540705,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-01-02",
    "was": 1250.0
@@ -38580,7 +38554,7 @@
    "itinerary": "Safaga & Hurghada (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540707,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-01-09",
    "was": 1250.0
@@ -38593,7 +38567,7 @@
    "itinerary": "North - Tiran (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540706,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-01-16",
    "was": 1250.0
@@ -38606,7 +38580,7 @@
    "itinerary": "North - Tiran (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540708,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-01-23",
    "was": 1250.0
@@ -38619,20 +38593,20 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540709,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-01-30",
    "was": 1350.0
   },
   "serenity::2027-02-06": {
-   "availability": 12,
+   "availability": 11,
    "boat": "serenity",
    "currency": "EUR",
    "end": "2027-02-13",
    "itinerary": "Safaga & Hurghada (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540710,
-   "price": 840.0,
+   "price": 1200.0,
    "slug": "serenity",
    "start": "2027-02-06",
    "was": 1200.0
@@ -38645,7 +38619,7 @@
    "itinerary": "North & Wrecks (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540711,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-02-13",
    "was": 1250.0
@@ -38658,20 +38632,20 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540712,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-02-20",
    "was": 1350.0
   },
   "serenity::2027-02-27": {
-   "availability": 14,
+   "availability": 13,
    "boat": "serenity",
    "currency": "EUR",
    "end": "2027-03-06",
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540713,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-02-27",
    "was": 1350.0
@@ -38684,7 +38658,7 @@
    "itinerary": "North & Wrecks (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540714,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-03-06",
    "was": 1250.0
@@ -38697,7 +38671,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540715,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-03-13",
    "was": 1350.0
@@ -38710,7 +38684,7 @@
    "itinerary": "North & Wrecks (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540716,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-03-20",
    "was": 1250.0
@@ -38723,7 +38697,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540717,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-03-27",
    "was": 1350.0
@@ -38736,7 +38710,7 @@
    "itinerary": "Safaga & Hurghada (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540720,
-   "price": 840.0,
+   "price": 1200.0,
    "slug": "serenity",
    "start": "2027-04-03",
    "was": 1200.0
@@ -38749,7 +38723,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540719,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-04-10",
    "was": 1350.0
@@ -38762,7 +38736,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540721,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-04-17",
    "was": 1350.0
@@ -38775,7 +38749,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540718,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-04-24",
    "was": 1350.0
@@ -38788,7 +38762,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540722,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-05-01",
    "was": 1350.0
@@ -38801,7 +38775,7 @@
    "itinerary": "North & Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540723,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-05-08",
    "was": 1250.0
@@ -38814,7 +38788,7 @@
    "itinerary": "Mini - Hurghada (Hurghada - Hurghada) 3 Nights",
    "nights": 3,
    "padi_id": 1540724,
-   "price": 630.0,
+   "price": 900.0,
    "slug": "serenity",
    "start": "2027-05-15",
    "was": 900.0
@@ -38827,7 +38801,7 @@
    "itinerary": "Mini - Wrecks (Hurghada - Hurghada) 3 Nights",
    "nights": 3,
    "padi_id": 1551547,
-   "price": 595.0,
+   "price": 850.0,
    "slug": "serenity",
    "start": "2027-05-18",
    "was": 850.0
@@ -38840,7 +38814,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540725,
-   "price": 980.0,
+   "price": 1400.0,
    "slug": "serenity",
    "start": "2027-05-22",
    "was": 1400.0
@@ -38853,7 +38827,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540726,
-   "price": 980.0,
+   "price": 1400.0,
    "slug": "serenity",
    "start": "2027-05-29",
    "was": 1400.0
@@ -38866,7 +38840,7 @@
    "itinerary": "North & Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540827,
-   "price": 910.0,
+   "price": 1300.0,
    "slug": "serenity",
    "start": "2027-06-05",
    "was": 1300.0
@@ -38879,7 +38853,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540826,
-   "price": 980.0,
+   "price": 1400.0,
    "slug": "serenity",
    "start": "2027-06-12",
    "was": 1400.0
@@ -38892,7 +38866,7 @@
    "itinerary": "Safaga & Hurghada (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540824,
-   "price": 840.0,
+   "price": 1200.0,
    "slug": "serenity",
    "start": "2027-06-19",
    "was": 1200.0
@@ -38905,7 +38879,7 @@
    "itinerary": "North - Ras Mohamed, Tiran, Dahab (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540825,
-   "price": 1050.0,
+   "price": 1500.0,
    "slug": "serenity",
    "start": "2027-07-30",
    "was": 1500.0
@@ -38918,7 +38892,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Port Ghalib - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540979,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-08-07",
    "was": 1350.0
@@ -38931,7 +38905,7 @@
    "itinerary": "North - Ras Mohamed, Tiran, Dahab (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540985,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-08-14",
    "was": 1250.0
@@ -38944,7 +38918,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540986,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-08-21",
    "was": 1250.0
@@ -38957,7 +38931,7 @@
    "itinerary": "North - Ras Mohamed, Tiran, Dahab (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540987,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-08-28",
    "was": 1250.0
@@ -38970,7 +38944,7 @@
    "itinerary": "North - Ras Mohamed, Tiran, Dahab (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540988,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-09-04",
    "was": 1250.0
@@ -38983,7 +38957,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540991,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-09-11",
    "was": 1350.0
@@ -38996,7 +38970,7 @@
    "itinerary": "North & Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540989,
-   "price": 910.0,
+   "price": 1300.0,
    "slug": "serenity",
    "start": "2027-09-18",
    "was": 1300.0
@@ -39009,7 +38983,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540990,
-   "price": 980.0,
+   "price": 1400.0,
    "slug": "serenity",
    "start": "2027-09-25",
    "was": 1400.0
@@ -39022,7 +38996,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540993,
-   "price": 1015.0,
+   "price": 1450.0,
    "slug": "serenity",
    "start": "2027-10-02",
    "was": 1450.0
@@ -39035,7 +39009,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540994,
-   "price": 1015.0,
+   "price": 1450.0,
    "slug": "serenity",
    "start": "2027-10-09",
    "was": 1450.0
@@ -39048,7 +39022,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540995,
-   "price": 1015.0,
+   "price": 1450.0,
    "slug": "serenity",
    "start": "2027-10-16",
    "was": 1450.0
@@ -39061,7 +39035,7 @@
    "itinerary": "North & Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540996,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-10-23",
    "was": 1350.0
@@ -39074,7 +39048,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540997,
-   "price": 1015.0,
+   "price": 1450.0,
    "slug": "serenity",
    "start": "2027-10-30",
    "was": 1450.0
@@ -39087,7 +39061,7 @@
    "itinerary": "North & Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540998,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-11-06",
    "was": 1350.0
@@ -39100,7 +39074,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1540999,
-   "price": 980.0,
+   "price": 1400.0,
    "slug": "serenity",
    "start": "2027-11-13",
    "was": 1400.0
@@ -39113,7 +39087,7 @@
    "itinerary": "North & Brothers (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1541000,
-   "price": 910.0,
+   "price": 1300.0,
    "slug": "serenity",
    "start": "2027-11-20",
    "was": 1300.0
@@ -39126,7 +39100,7 @@
    "itinerary": "North & Wrecks (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1541001,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-11-27",
    "was": 1350.0
@@ -39139,7 +39113,7 @@
    "itinerary": "North - Tiran (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1541003,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-12-04",
    "was": 1250.0
@@ -39152,7 +39126,7 @@
    "itinerary": "Brothers, Daedalus, Elphinstone (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1541004,
-   "price": 945.0,
+   "price": 1350.0,
    "slug": "serenity",
    "start": "2027-12-11",
    "was": 1350.0
@@ -39165,7 +39139,7 @@
    "itinerary": "Mini - Wrecks (Hurghada - Hurghada) 3 Nights",
    "nights": 3,
    "padi_id": 1541005,
-   "price": 595.0,
+   "price": 850.0,
    "slug": "serenity",
    "start": "2027-12-21",
    "was": 850.0
@@ -39178,7 +39152,7 @@
    "itinerary": "North - Tiran (Hurghada - Hurghada) 7 Nights",
    "nights": 7,
    "padi_id": 1541006,
-   "price": 875.0,
+   "price": 1250.0,
    "slug": "serenity",
    "start": "2027-12-25",
    "was": 1250.0
@@ -39691,7 +39665,7 @@
    "was": 699.0
   },
   "snefro-love::2027-10-07": {
-   "availability": 20,
+   "availability": 18,
    "boat": "snefro-love",
    "currency": "EUR",
    "end": "2027-10-11",
@@ -39873,7 +39847,7 @@
    "was": 479.0
   },
   "snefro-pearl::2026-12-09": {
-   "availability": 0,
+   "availability": 2,
    "boat": "snefro-pearl",
    "currency": "EUR",
    "end": "2026-12-12",
@@ -39912,7 +39886,7 @@
    "was": 529.0
   },
   "snefro-pearl::2026-12-20": {
-   "availability": 8,
+   "availability": 6,
    "boat": "snefro-pearl",
    "currency": "EUR",
    "end": "2026-12-23",
@@ -40354,7 +40328,7 @@
    "was": 582.0
   },
   "snefro-pearl::2027-04-18": {
-   "availability": 10,
+   "availability": 12,
    "boat": "snefro-pearl",
    "currency": "EUR",
    "end": "2027-04-21",
@@ -41602,7 +41576,7 @@
    "was": 1169.0
   },
   "snefro-target::2026-12-26": {
-   "availability": 14,
+   "availability": 0,
    "boat": "snefro-target",
    "currency": "EUR",
    "end": "2027-01-02",
@@ -42915,7 +42889,7 @@
    "was": 1315.0
   },
   "tala::2027-10-31": {
-   "availability": 22,
+   "availability": 16,
    "boat": "tala",
    "currency": "EUR",
    "end": "2027-11-07",

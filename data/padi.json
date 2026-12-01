@@ -1,5 +1,5 @@
 {
- "collected": "2026-11-30",
+ "collected": "2026-12-01",
  "source": "padi.com",
  "trips": {
   "all-star-ghani::Brothers Daedalus Elphinstone (Hurghada - Hurghada)": {
@@ -48204,12 +48204,12 @@
    "name": "Alsuraya",
    "operator": null,
    "sailings": {
-    "dated": 52,
+    "dated": 51,
     "first": "2026-12-05",
-    "in_season": 18,
+    "in_season": 17,
     "last": "2028-09-02",
-    "priced": 17,
-    "read": 52,
+    "priced": 16,
+    "read": 51,
     "unpriced": 2
    },
    "slug": "alsuraya",
@@ -49094,12 +49094,12 @@
    "name": "New Sambo Safari Boat",
    "operator": null,
    "sailings": {
-    "dated": 99,
-    "first": "2026-12-01",
+    "dated": 98,
+    "first": "2026-12-03",
     "in_season": 20,
     "last": "2028-07-15",
     "priced": 17,
-    "read": 99,
+    "read": 98,
     "unpriced": 35
    },
    "slug": "new-sambo-safari-boat-2",
