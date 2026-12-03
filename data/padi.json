@@ -1,5 +1,5 @@
 {
- "collected": "2026-12-01",
+ "collected": "2026-12-03",
  "source": "padi.com",
  "trips": {
   "all-star-ghani::Brothers Daedalus Elphinstone (Hurghada - Hurghada)": {
@@ -48427,12 +48427,12 @@
    "name": "MY Blue",
    "operator": "BLUE PLANET",
    "sailings": {
-    "dated": 49,
-    "first": "2026-12-03",
+    "dated": 48,
+    "first": "2026-12-10",
     "in_season": 17,
     "last": "2027-12-30",
     "priced": 15,
-    "read": 49,
+    "read": 48,
     "unpriced": 5
    },
    "slug": "my-blue",
@@ -48495,12 +48495,12 @@
    "name": "MY Blue Pearl",
    "operator": "BLUE PLANET",
    "sailings": {
-    "dated": 49,
-    "first": "2026-12-03",
+    "dated": 48,
+    "first": "2026-12-10",
     "in_season": 17,
     "last": "2027-12-30",
     "priced": 17,
-    "read": 49,
+    "read": 48,
     "unpriced": 0
    },
    "slug": "my-blue-pearl",
@@ -48518,12 +48518,12 @@
    "name": "MY Blue Seas",
    "operator": "BLUE PLANET",
    "sailings": {
-    "dated": 46,
-    "first": "2026-12-03",
+    "dated": 45,
+    "first": "2026-12-10",
     "in_season": 16,
     "last": "2027-12-30",
     "priced": 16,
-    "read": 46,
+    "read": 45,
     "unpriced": 0
    },
    "slug": "my-blue-seas",
@@ -48541,12 +48541,12 @@
    "name": "MY Blue Storm",
    "operator": "BLUE PLANET",
    "sailings": {
-    "dated": 49,
-    "first": "2026-12-03",
+    "dated": 48,
+    "first": "2026-12-10",
     "in_season": 17,
     "last": "2027-12-30",
     "priced": 16,
-    "read": 49,
+    "read": 48,
     "unpriced": 1
    },
    "slug": "my-blue-storm",
@@ -48745,12 +48745,12 @@
    "name": "MV Emperor Elite",
    "operator": "EMPEROR DIVERS",
    "sailings": {
-    "dated": 80,
-    "first": "2026-12-03",
+    "dated": 79,
+    "first": "2026-12-10",
     "in_season": 13,
     "last": "2028-12-21",
     "priced": 13,
-    "read": 80,
+    "read": 79,
     "unpriced": 0
    },
    "slug": "mv-emperor-elite",
@@ -48813,12 +48813,12 @@
    "name": "Explorer Ventures -  Grand Sea Explorer",
    "operator": "EXPLORER VENTURES",
    "sailings": {
-    "dated": 100,
-    "first": "2026-12-03",
+    "dated": 99,
+    "first": "2026-12-10",
     "in_season": 17,
     "last": "2028-12-28",
     "priced": 17,
-    "read": 100,
+    "read": 99,
     "unpriced": 0
    },
    "slug": "explorer-ventures-grand-sea-explorer",
@@ -48857,12 +48857,12 @@
    "name": "Freedom IV",
    "operator": "UMBI DIVERS",
    "sailings": {
-    "dated": 6,
-    "first": "2026-12-02",
+    "dated": 5,
+    "first": "2026-12-09",
     "in_season": 0,
     "last": "2027-02-03",
     "priced": 0,
-    "read": 6,
+    "read": 5,
     "unpriced": 1
    },
    "slug": "freedom-iv",
@@ -48994,9 +48994,9 @@
    "operator": null,
    "sailings": {
     "dated": 100,
-    "first": "2026-12-03",
+    "first": "2026-12-10",
     "in_season": 17,
-    "last": "2028-11-23",
+    "last": "2028-11-30",
     "priced": 17,
     "read": 100,
     "unpriced": 1
@@ -49049,12 +49049,12 @@
    "name": "MY Independence II",
    "operator": null,
    "sailings": {
-    "dated": 21,
-    "first": "2026-12-03",
+    "dated": 20,
+    "first": "2026-12-10",
     "in_season": 9,
     "last": "2027-10-14",
     "priced": 7,
-    "read": 21,
+    "read": 20,
     "unpriced": 4
    },
    "slug": "my-independence-ii",
@@ -49071,13 +49071,13 @@
    "name": "MY Lady M",
    "operator": null,
    "sailings": {
-    "dated": 3,
-    "first": "2026-12-02",
+    "dated": 2,
+    "first": "2026-12-19",
     "in_season": 0,
     "last": "2026-12-27",
     "priced": 0,
-    "read": 3,
-    "unpriced": 3
+    "read": 2,
+    "unpriced": 2
    },
    "slug": "my-lady-m",
    "specs": {
@@ -49094,12 +49094,12 @@
    "name": "New Sambo Safari Boat",
    "operator": null,
    "sailings": {
-    "dated": 98,
-    "first": "2026-12-03",
+    "dated": 97,
+    "first": "2026-12-06",
     "in_season": 20,
     "last": "2028-07-15",
     "priced": 17,
-    "read": 98,
+    "read": 97,
     "unpriced": 35
    },
    "slug": "new-sambo-safari-boat-2",
@@ -49364,9 +49364,9 @@
    "operator": "KING SNEFRO",
    "sailings": {
     "dated": 100,
-    "first": "2026-12-02",
+    "first": "2026-12-06",
     "in_season": 35,
-    "last": "2027-11-14",
+    "last": "2027-11-17",
     "priced": 35,
     "read": 100,
     "unpriced": 0
@@ -49454,12 +49454,12 @@
    "name": "MV Tala",
    "operator": "RED SEA EXPLORERS",
    "sailings": {
-    "dated": 94,
-    "first": "2026-12-03",
+    "dated": 93,
+    "first": "2026-12-17",
     "in_season": 16,
     "last": "2028-12-28",
     "priced": 16,
-    "read": 94,
+    "read": 93,
     "unpriced": 0
    },
    "slug": "mv-tala",
