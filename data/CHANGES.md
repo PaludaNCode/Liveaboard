@@ -9,6 +9,19 @@ Do not edit by hand — the next run rewrites the file around this header.
 changes: HEAD -> 2026-11-07
 ===========================
 
+fees (4)
+  Blue Horizon           combined_fees    not listed -> 90-320 USD / per_trip
+  Blue Horizon           marine_park      90-200 USD / per_trip -> no longer listed
+  Blue Melody            combined_fees    not listed -> 90-320 USD / per_trip
+  Blue Melody            marine_park      90-200 USD / per_trip -> no longer listed
+```
+
+## 2026-11-07
+
+```
+changes: HEAD -> 2026-11-07
+===========================
+
 fees (16)
   Dolce Vita Liveaboard, course           not listed -> 190-435 EUR / per_trip
   Dolce Vita Liveaboard, dive_insurance   included -> no longer listed

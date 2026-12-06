@@ -11,6 +11,53 @@
   "price_down": [],
   "fees": [
    {
+    "boat": "Blue Horizon",
+    "code": "combined_fees",
+    "was": "not listed",
+    "now": "90-320 USD / per_trip"
+   },
+   {
+    "boat": "Blue Horizon",
+    "code": "marine_park",
+    "was": "90-200 USD / per_trip",
+    "now": "no longer listed"
+   },
+   {
+    "boat": "Blue Melody",
+    "code": "combined_fees",
+    "was": "not listed",
+    "now": "90-320 USD / per_trip"
+   },
+   {
+    "boat": "Blue Melody",
+    "code": "marine_park",
+    "was": "90-200 USD / per_trip",
+    "now": "no longer listed"
+   }
+  ],
+  "vessels_gone": [],
+  "vessels_emptied": [],
+  "months_gone": [],
+  "vessels_new": [],
+  "fx": [],
+  "price_rounding": 0,
+  "renumbered": 0,
+  "availability_newly_read": false,
+  "quiet": false,
+  "day": "2026-12-06"
+ },
+ {
+  "before": "HEAD",
+  "after": "2026-11-07",
+  "added": [],
+  "sold_out": [],
+  "returned": [],
+  "withdrawn": [],
+  "relisted": [],
+  "price_up": [],
+  "price_down": [],
+  "fees": [
+   {
     "boat": "Dolce Vita Liveaboard, Egypt",
     "code": "course",
     "was": "not listed",
@@ -117,46 +164,5 @@
   "availability_newly_read": false,
   "quiet": false,
   "day": "2026-11-29"
- },
- {
-  "before": "HEAD",
-  "after": "2026-11-07",
-  "added": [],
-  "sold_out": [],
-  "returned": [],
-  "withdrawn": [],
-  "relisted": [],
-  "price_up": [],
-  "price_down": [],
-  "fees": [
-   {
-    "boat": "Iceberg",
-    "code": "combined_fees",
-    "was": "140 EUR / per_trip",
-    "now": "50-140 EUR / per_trip"
-   },
-   {
-    "boat": "New Sambo",
-    "code": "marine_park",
-    "was": "25-60 EUR / per_trip",
-    "now": "25-145 EUR / per_trip"
-   },
-   {
-    "boat": "New Sambo",
-    "code": "service_charge",
-    "was": "30 EUR / per_trip",
-    "now": "30-100 EUR / per_trip"
-   }
-  ],
-  "vessels_gone": [],
-  "vessels_emptied": [],
-  "months_gone": [],
-  "vessels_new": [],
-  "fx": [],
-  "price_rounding": 0,
-  "renumbered": 0,
-  "availability_newly_read": false,
-  "quiet": false,
-  "day": "2026-11-22"
  }
 ]
