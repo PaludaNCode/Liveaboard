@@ -10,6 +10,19 @@ changes: HEAD -> 2026-11-07
 ===========================
 
 fees (4)
+  ALSURAYA               private_guide    450 EUR / per_trip -> 500-1000 EUR / per_trip
+  Amelie                 course           210-370 EUR / per_trip -> 50-650 EUR / per_trip
+  Amelie Adventures      course           100 EUR / per_trip -> 50-650 EUR / per_trip
+  Sinaistar              combined_fees    190 EUR / per_trip -> 220 EUR / per_trip
+```
+
+## 2026-11-07
+
+```
+changes: HEAD -> 2026-11-07
+===========================
+
+fees (4)
   Blue Horizon           combined_fees    not listed -> 90-320 USD / per_trip
   Blue Horizon           marine_park      90-200 USD / per_trip -> no longer listed
   Blue Melody            combined_fees    not listed -> 90-320 USD / per_trip
