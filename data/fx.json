@@ -1,11 +1,11 @@
 {
   "display_currency": "EUR",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "source": "European Central Bank euro foreign exchange reference rates",
   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
-  "retrieved": "2026-12-14",
+  "retrieved": "2026-12-16",
   "rates": {
-    "GBP": 1.19706,
-    "USD": 0.929887
+    "GBP": 1.194957,
+    "USD": 0.931706
   }
 }
