@@ -9,6 +9,18 @@ Do not edit by hand — the next run rewrites the file around this header.
 changes: HEAD -> 2026-11-07
 ===========================
 
+fees (3)
+  Red Sea Blue Force 2   course           180-240 EUR / per_trip -> 190-250 EUR / per_trip
+  Red Sea Blue Force 2   gear_rental      170 EUR / per_week -> 180 EUR / per_week
+  Red Sea Blue Force 2   nitrox_course    160 EUR / per_trip -> 170 EUR / per_trip
+```
+
+## 2026-11-07
+
+```
+changes: HEAD -> 2026-11-07
+===========================
+
 fees (4)
   ALSURAYA               private_guide    450 EUR / per_trip -> 500-1000 EUR / per_trip
   Amelie                 course           210-370 EUR / per_trip -> 50-650 EUR / per_trip

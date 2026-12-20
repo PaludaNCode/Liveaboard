@@ -11,6 +11,47 @@
   "price_down": [],
   "fees": [
    {
+    "boat": "Red Sea Blue Force 2",
+    "code": "course",
+    "was": "180-240 EUR / per_trip",
+    "now": "190-250 EUR / per_trip"
+   },
+   {
+    "boat": "Red Sea Blue Force 2",
+    "code": "gear_rental",
+    "was": "170 EUR / per_week",
+    "now": "180 EUR / per_week"
+   },
+   {
+    "boat": "Red Sea Blue Force 2",
+    "code": "nitrox_course",
+    "was": "160 EUR / per_trip",
+    "now": "170 EUR / per_trip"
+   }
+  ],
+  "vessels_gone": [],
+  "vessels_emptied": [],
+  "months_gone": [],
+  "vessels_new": [],
+  "fx": [],
+  "price_rounding": 0,
+  "renumbered": 0,
+  "availability_newly_read": false,
+  "quiet": false,
+  "day": "2026-12-20"
+ },
+ {
+  "before": "HEAD",
+  "after": "2026-11-07",
+  "added": [],
+  "sold_out": [],
+  "returned": [],
+  "withdrawn": [],
+  "relisted": [],
+  "price_up": [],
+  "price_down": [],
+  "fees": [
+   {
     "boat": "ALSURAYA",
     "code": "private_guide",
     "was": "450 EUR / per_trip",
@@ -45,52 +86,5 @@
   "availability_newly_read": false,
   "quiet": false,
   "day": "2026-12-13"
- },
- {
-  "before": "HEAD",
-  "after": "2026-11-07",
-  "added": [],
-  "sold_out": [],
-  "returned": [],
-  "withdrawn": [],
-  "relisted": [],
-  "price_up": [],
-  "price_down": [],
-  "fees": [
-   {
-    "boat": "Blue Horizon",
-    "code": "combined_fees",
-    "was": "not listed",
-    "now": "90-320 USD / per_trip"
-   },
-   {
-    "boat": "Blue Horizon",
-    "code": "marine_park",
-    "was": "90-200 USD / per_trip",
-    "now": "no longer listed"
-   },
-   {
-    "boat": "Blue Melody",
-    "code": "combined_fees",
-    "was": "not listed",
-    "now": "90-320 USD / per_trip"
-   },
-   {
-    "boat": "Blue Melody",
-    "code": "marine_park",
-    "was": "90-200 USD / per_trip",
-    "now": "no longer listed"
-   }
-  ],
-  "vessels_gone": [],
-  "vessels_emptied": [],
-  "months_gone": [],
-  "vessels_new": [],
-  "fx": [],
-  "price_rounding": 0,
-  "renumbered": 0,
-  "availability_newly_read": false,
-  "quiet": false,
-  "day": "2026-12-06"
  }
 ]
