@@ -9,6 +9,28 @@
   "relisted": [],
   "price_up": [],
   "price_down": [],
+  "fees": [],
+  "vessels_gone": [],
+  "vessels_emptied": [],
+  "months_gone": [],
+  "vessels_new": [],
+  "fx": [],
+  "price_rounding": 0,
+  "renumbered": 0,
+  "availability_newly_read": false,
+  "quiet": true,
+  "day": "2026-12-27"
+ },
+ {
+  "before": "HEAD",
+  "after": "2026-11-07",
+  "added": [],
+  "sold_out": [],
+  "returned": [],
+  "withdrawn": [],
+  "relisted": [],
+  "price_up": [],
+  "price_down": [],
   "fees": [
    {
     "boat": "Red Sea Blue Force 2",
@@ -39,52 +61,5 @@
   "availability_newly_read": false,
   "quiet": false,
   "day": "2026-12-20"
- },
- {
-  "before": "HEAD",
-  "after": "2026-11-07",
-  "added": [],
-  "sold_out": [],
-  "returned": [],
-  "withdrawn": [],
-  "relisted": [],
-  "price_up": [],
-  "price_down": [],
-  "fees": [
-   {
-    "boat": "ALSURAYA",
-    "code": "private_guide",
-    "was": "450 EUR / per_trip",
-    "now": "500-1000 EUR / per_trip"
-   },
-   {
-    "boat": "Amelie",
-    "code": "course",
-    "was": "210-370 EUR / per_trip",
-    "now": "50-650 EUR / per_trip"
-   },
-   {
-    "boat": "Amelie Adventures",
-    "code": "course",
-    "was": "100 EUR / per_trip",
-    "now": "50-650 EUR / per_trip"
-   },
-   {
-    "boat": "Sinaistar",
-    "code": "combined_fees",
-    "was": "190 EUR / per_trip",
-    "now": "220 EUR / per_trip"
-   }
-  ],
-  "vessels_gone": [],
-  "vessels_emptied": [],
-  "months_gone": [],
-  "vessels_new": [],
-  "fx": [],
-  "price_rounding": 0,
-  "renumbered": 0,
-  "availability_newly_read": false,
-  "quiet": false,
-  "day": "2026-12-13"
  }
 ]

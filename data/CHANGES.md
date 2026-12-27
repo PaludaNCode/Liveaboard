@@ -9,6 +9,15 @@ Do not edit by hand — the next run rewrites the file around this header.
 changes: HEAD -> 2026-11-07
 ===========================
 
+nothing moved.
+```
+
+## 2026-11-07
+
+```
+changes: HEAD -> 2026-11-07
+===========================
+
 fees (3)
   Red Sea Blue Force 2   course           180-240 EUR / per_trip -> 190-250 EUR / per_trip
   Red Sea Blue Force 2   gear_rental      170 EUR / per_week -> 180 EUR / per_week
