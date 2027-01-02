@@ -332927,7 +332927,7 @@
   "divebooker_berths_read": "2026-11-23",
   "berths_note": "departures[].berths is one block per seller: [seller index into sellers, places left at the advertised price, [cabins], berths left on the sailing, and -- only where it is not berths_read -- the day that seller's ladder was read]. Each cabin is [name index into cabin_names, price per person in the display currency, places left (0 = full, null = not stated), single-occupancy surcharge %]. Both counts are totals -- the first across every room selling at the advertised price, the second across every room at any price -- and either is null where any room it covers does not state a count, because one unstated figure makes the sum unknown rather than partial. The two are different claims and are never merged: PADI Travel publishes only the second, and it was measured against liveaboard.com's rather than assumed (77% exact, 88% within two berths, against 22% for the count at the advertised price). A seller that publishes a count but no ladder has a null cabin list: 24 places and 24 places at a stated price are different claims, and only the second is a ladder.",
   "deals": {
-    "read": "2027-01-01",
+    "read": "2027-01-02",
     "source": "padi.com",
     "url": "https://travel.padi.com/api/v2/travel/promotions/?country=110&country=120&date=2027-05-01&date=2027-06-01&date=2027-07-01&date=2027-08-01",
     "listing": "https://travel.padi.com/liveaboard-deals/",
@@ -332955,6 +332955,53 @@
         ]
       },
       {
+        "boat": "blue-melody",
+        "boat_name": "Blue Melody",
+        "title": "Flash Sale 50% Off",
+        "kind": "Discount %",
+        "value": 50.0,
+        "price": 721,
+        "was": 1442,
+        "quoted": 763.0,
+        "quoted_was": 1526.0,
+        "currency": "USD",
+        "start": "2027-05-22",
+        "end": "2027-05-29",
+        "url": "https://travel.padi.com/liveaboard/egypt/my-blue-melody/",
+        "nights": 7,
+        "terms": [
+          "Applicable for new bookings made between 1st and 17th January 2027.",
+          "Discount can not be applied retrospectively.",
+          "Departures can be added or removed at any time.",
+          "Cannot be combined with Loyalty Discounts Cannot be combined with any free space group offers, including charter offers All bookings require 100% payment at the time of booking to confirm.",
+          "All bookings are non-changeable and non-refundable"
+        ]
+      },
+      {
+        "boat": "red-sea-aggressor-ii",
+        "boat_name": "Red Sea Aggressor II",
+        "title": "Starting at $1349",
+        "kind": "Fixed amount",
+        "value": 1411.0,
+        "price": 1274,
+        "was": 2607,
+        "quoted": 1349.0,
+        "quoted_was": 2760.0,
+        "currency": "USD",
+        "start": "2027-05-29",
+        "end": "2027-06-05",
+        "url": "https://travel.padi.com/liveaboard/united-states-of-america-usa/red-sea-aggressor-ii/",
+        "nights": 7,
+        "terms": [
+          "Specials are not retroactive. Specials are subject to change without notice.Money-saving discounts, other promotions, and the non-diver rate do not apply.",
+          "The below specials do not apply to group reservations, unless stated otherwise.",
+          "Booking Dates: Dec 26 - Jan 31, 2027",
+          "Travel Dates: Apr 24 - May 01 | May 01 - May 08 | May 08 - May 15 | May 22 - May 29 | May 29 - Jun 05 | Jun 05 - Jun 12 | Jun 19 - Jun 26 | Jun 26 - Jul 03 | Jul 03 - Jul 10, 2027",
+          "The 'starting at' price is based on deluxe accommodations",
+          "Single supplement (private stateroom) double the above price."
+        ]
+      },
+      {
         "boat": "red-sea-aggressor-v",
         "boat_name": "Red Sea Aggressor V",
         "title": "Starting at $899",
@@ -332965,8 +333012,8 @@
         "quoted": 899.0,
         "quoted_was": 2799.0,
         "currency": "USD",
-        "start": "2027-05-15",
-        "end": "2027-05-22",
+        "start": "2027-06-19",
+        "end": "2027-06-26",
         "url": "https://travel.padi.com/liveaboard/united-states-of-america-usa/red-sea-aggressor-v/",
         "nights": 7,
         "terms": [
@@ -332989,8 +333036,8 @@
         "quoted": 999.0,
         "quoted_was": 2699.0,
         "currency": "USD",
-        "start": "2027-05-29",
-        "end": "2027-06-05",
+        "start": "2027-06-26",
+        "end": "2027-07-03",
         "url": "https://travel.padi.com/liveaboard/united-states-of-america-usa/red-sea-aggressor-iv/",
         "nights": 7,
         "terms": [
@@ -333000,75 +333047,6 @@
           "*No other promotions or money saving specials apply.",
           "* The 'starting at' price is based on deluxe accommodations",
           "* Single supplement (private stateroom) double the above price for deluxe acc"
-        ]
-      },
-      {
-        "boat": "discovery-i",
-        "boat_name": "Discovery I",
-        "title": "15% Early Bird",
-        "kind": "Discount %",
-        "value": 15.0,
-        "price": 765,
-        "was": 900,
-        "quoted": 765.0,
-        "quoted_was": 900.0,
-        "currency": "EUR",
-        "start": "2027-06-05",
-        "end": "2027-06-12",
-        "url": "https://travel.padi.com/liveaboard/egypt/my-discovery-i/",
-        "nights": 7,
-        "terms": [
-          "15% Early Bird Discount: Valid for all 2027 & 2028 trips, excluding high season (September, October, and November 2027).",
-          "Valid for all other 2027 trips on Grand Discovery, Discovery I, and Discovery II.",
-          "Valid until January 19th, 2027.",
-          "Other money saving specials and discounts do not apply"
-        ]
-      },
-      {
-        "boat": "red-sea-aggressor-ii",
-        "boat_name": "Red Sea Aggressor II",
-        "title": "Starting at $1349",
-        "kind": "Fixed amount",
-        "value": 1411.0,
-        "price": 1274,
-        "was": 2607,
-        "quoted": 1349.0,
-        "quoted_was": 2760.0,
-        "currency": "USD",
-        "start": "2027-06-05",
-        "end": "2027-06-12",
-        "url": "https://travel.padi.com/liveaboard/united-states-of-america-usa/red-sea-aggressor-ii/",
-        "nights": 7,
-        "terms": [
-          "Specials are not retroactive. Specials are subject to change without notice.Money-saving discounts, other promotions, and the non-diver rate do not apply.",
-          "The below specials do not apply to group reservations, unless stated otherwise.",
-          "Booking Dates: Dec 26 - Jan 31, 2027",
-          "Travel Dates: Apr 24 - May 01 | May 01 - May 08 | May 08 - May 15 | May 22 - May 29 | May 29 - Jun 05 | Jun 05 - Jun 12 | Jun 19 - Jun 26 | Jun 26 - Jul 03 | Jul 03 - Jul 10, 2027",
-          "The 'starting at' price is based on deluxe accommodations",
-          "Single supplement (private stateroom) double the above price."
-        ]
-      },
-      {
-        "boat": "blue-melody",
-        "boat_name": "Blue Melody",
-        "title": "Flash Sale 50% Off",
-        "kind": "Discount %",
-        "value": 50.0,
-        "price": 721,
-        "was": 1442,
-        "quoted": 763.0,
-        "quoted_was": 1526.0,
-        "currency": "USD",
-        "start": "2027-06-12",
-        "end": "2027-06-19",
-        "url": "https://travel.padi.com/liveaboard/egypt/my-blue-melody/",
-        "nights": 7,
-        "terms": [
-          "Applicable for new bookings made between 1st and 17th January 2027.",
-          "Discount can not be applied retrospectively.",
-          "Departures can be added or removed at any time.",
-          "Cannot be combined with Loyalty Discounts Cannot be combined with any free space group offers, including charter offers All bookings require 100% payment at the time of booking to confirm.",
-          "All bookings are non-changeable and non-refundable"
         ]
       },
       {
@@ -333124,12 +333102,34 @@
         "quoted": 1041.25,
         "quoted_was": 1225.0,
         "currency": "EUR",
-        "start": "2027-08-28",
-        "end": "2027-09-04",
+        "start": "2027-08-07",
+        "end": "2027-08-14",
         "url": "https://travel.padi.com/liveaboard/egypt/my-grand-discovery/",
         "nights": 7,
         "terms": [
           "15% Early Bird Discount: Valid for all 2027 & 2028 trips, excluding high season (September, October, and November 2027).",
+          "Valid until January 19th, 2027.",
+          "Other money saving specials and discounts do not apply"
+        ]
+      },
+      {
+        "boat": "discovery-i",
+        "boat_name": "Discovery I",
+        "title": "15% Early Bird",
+        "kind": "Discount %",
+        "value": 15.0,
+        "price": 765,
+        "was": 900,
+        "quoted": 765.0,
+        "quoted_was": 900.0,
+        "currency": "EUR",
+        "start": "2027-08-28",
+        "end": "2027-09-04",
+        "url": "https://travel.padi.com/liveaboard/egypt/my-discovery-i/",
+        "nights": 7,
+        "terms": [
+          "15% Early Bird Discount: Valid for all 2027 & 2028 trips, excluding high season (September, October, and November 2027).",
+          "Valid for all other 2027 trips on Grand Discovery, Discovery I, and Discovery II.",
           "Valid until January 19th, 2027.",
           "Other money saving specials and discounts do not apply"
         ]
@@ -333145,61 +333145,59 @@
         "url": "https://travel.padi.com/liveaboard/united-states-of-america-usa/palau-aggressor-ii/"
       }
     ],
-    "previous": "2026-12-31",
+    "previous": "2027-01-01",
     "changes": {
-      "new": [
-        "blue-horizon",
-        "blue-melody"
-      ],
-      "withdrawn": [
-        "all-star-red-sea",
-        "serenity"
-      ],
+      "new": [],
+      "withdrawn": [],
       "changed": [
         {
           "moved": [
             "sailing"
           ],
           "before": {
-            "boat": "carlton",
-            "boat_name": "Carlton",
-            "title": "Save €10%",
+            "boat": "blue-melody",
+            "boat_name": "Blue Melody",
+            "title": "Flash Sale 50% Off",
             "kind": "Discount %",
-            "value": 10.0,
-            "price": 536,
-            "was": 595,
-            "quoted": 535.5,
-            "quoted_was": 595.0,
-            "currency": "EUR",
+            "value": 50.0,
+            "price": 721,
+            "was": 1442,
+            "quoted": 763.0,
+            "quoted_was": 1526.0,
+            "currency": "USD",
             "start": "2027-06-12",
-            "end": "2027-06-16",
-            "url": "https://travel.padi.com/liveaboard/egypt/my-carlton/",
-            "nights": 4,
+            "end": "2027-06-19",
+            "url": "https://travel.padi.com/liveaboard/egypt/my-blue-melody/",
+            "nights": 7,
             "terms": [
-              "Valid for bookings made before departure date",
-              "Other money saving specials and discounts do not apply",
-              "Applicable to selected departures only"
+              "Applicable for new bookings made between 1st and 17th January 2027.",
+              "Discount can not be applied retrospectively.",
+              "Departures can be added or removed at any time.",
+              "Cannot be combined with Loyalty Discounts Cannot be combined with any free space group offers, including charter offers All bookings require 100% payment at the time of booking to confirm.",
+              "All bookings are non-changeable and non-refundable"
             ]
           },
           "after": {
-            "boat": "carlton",
-            "boat_name": "Carlton",
-            "title": "Save €10%",
+            "boat": "blue-melody",
+            "boat_name": "Blue Melody",
+            "title": "Flash Sale 50% Off",
             "kind": "Discount %",
-            "value": 10.0,
-            "price": 536,
-            "was": 595,
-            "quoted": 535.5,
-            "quoted_was": 595.0,
-            "currency": "EUR",
-            "start": "2027-08-03",
-            "end": "2027-08-07",
-            "url": "https://travel.padi.com/liveaboard/egypt/my-carlton/",
-            "nights": 4,
+            "value": 50.0,
+            "price": 721,
+            "was": 1442,
+            "quoted": 763.0,
+            "quoted_was": 1526.0,
+            "currency": "USD",
+            "start": "2027-05-22",
+            "end": "2027-05-29",
+            "url": "https://travel.padi.com/liveaboard/egypt/my-blue-melody/",
+            "nights": 7,
             "terms": [
-              "Valid for bookings made before departure date",
-              "Other money saving specials and discounts do not apply",
-              "Applicable to selected departures only"
+              "Applicable for new bookings made between 1st and 17th January 2027.",
+              "Discount can not be applied retrospectively.",
+              "Departures can be added or removed at any time.",
+              "Cannot be combined with Loyalty Discounts Cannot be combined with any free space group offers, including charter offers All bookings require 100% payment at the time of booking to confirm.",
+              "All bookings are non-changeable and non-refundable"
             ]
           }
         },
@@ -333208,27 +333206,55 @@
             "sailing"
           ],
           "before": {
-            "boat": "grand-discovery",
-            "boat_name": "Grand Discovery",
+            "boat": "discovery-i",
+            "boat_name": "Discovery I",
             "title": "15% Early Bird",
             "kind": "Discount %",
             "value": 15.0,
-            "price": 1041,
-            "was": 1225,
-            "quoted": 1041.25,
-            "quoted_was": 1225.0,
+            "price": 765,
+            "was": 900,
+            "quoted": 765.0,
+            "quoted_was": 900.0,
             "currency": "EUR",
-            "start": "2027-06-26",
-            "end": "2027-07-03",
-            "url": "https://travel.padi.com/liveaboard/egypt/my-grand-discovery/",
+            "start": "2027-06-05",
+            "end": "2027-06-12",
+            "url": "https://travel.padi.com/liveaboard/egypt/my-discovery-i/",
             "nights": 7,
             "terms": [
               "15% Early Bird Discount: Valid for all 2027 & 2028 trips, excluding high season (September, October, and November 2027).",
+              "Valid for all other 2027 trips on Grand Discovery, Discovery I, and Discovery II.",
               "Valid until January 19th, 2027.",
               "Other money saving specials and discounts do not apply"
             ]
           },
           "after": {
+            "boat": "discovery-i",
+            "boat_name": "Discovery I",
+            "title": "15% Early Bird",
+            "kind": "Discount %",
+            "value": 15.0,
+            "price": 765,
+            "was": 900,
+            "quoted": 765.0,
+            "quoted_was": 900.0,
+            "currency": "EUR",
+            "start": "2027-08-28",
+            "end": "2027-09-04",
+            "url": "https://travel.padi.com/liveaboard/egypt/my-discovery-i/",
+            "nights": 7,
+            "terms": [
+              "15% Early Bird Discount: Valid for all 2027 & 2028 trips, excluding high season (September, October, and November 2027).",
+              "Valid for all other 2027 trips on Grand Discovery, Discovery I, and Discovery II.",
+              "Valid until January 19th, 2027.",
+              "Other money saving specials and discounts do not apply"
+            ]
+          }
+        },
+        {
+          "moved": [
+            "sailing"
+          ],
+          "before": {
             "boat": "grand-discovery",
             "boat_name": "Grand Discovery",
             "title": "15% Early Bird",
@@ -333248,6 +333274,27 @@
               "Valid until January 19th, 2027.",
               "Other money saving specials and discounts do not apply"
             ]
+          },
+          "after": {
+            "boat": "grand-discovery",
+            "boat_name": "Grand Discovery",
+            "title": "15% Early Bird",
+            "kind": "Discount %",
+            "value": 15.0,
+            "price": 1041,
+            "was": 1225,
+            "quoted": 1041.25,
+            "quoted_was": 1225.0,
+            "currency": "EUR",
+            "start": "2027-08-07",
+            "end": "2027-08-14",
+            "url": "https://travel.padi.com/liveaboard/egypt/my-grand-discovery/",
+            "nights": 7,
+            "terms": [
+              "15% Early Bird Discount: Valid for all 2027 & 2028 trips, excluding high season (September, October, and November 2027).",
+              "Valid until January 19th, 2027.",
+              "Other money saving specials and discounts do not apply"
+            ]
           }
         },
         {
@@ -333255,30 +333302,112 @@
             "sailing"
           ],
           "before": {
-            "boat": "red-sea-aggressor-v",
-            "boat_name": "Red Sea Aggressor V",
-            "title": "Starting at $899",
+            "boat": "red-sea-aggressor-ii",
+            "boat_name": "Red Sea Aggressor II",
+            "title": "Starting at $1349",
             "kind": "Fixed amount",
-            "value": 1900.0,
-            "price": 849,
-            "was": 2644,
-            "quoted": 899.0,
-            "quoted_was": 2799.0,
+            "value": 1411.0,
+            "price": 1274,
+            "was": 2607,
+            "quoted": 1349.0,
+            "quoted_was": 2760.0,
             "currency": "USD",
-            "start": "2027-06-19",
-            "end": "2027-06-26",
-            "url": "https://travel.padi.com/liveaboard/united-states-of-america-usa/red-sea-aggressor-v/",
+            "start": "2027-06-05",
+            "end": "2027-06-12",
+            "url": "https://travel.padi.com/liveaboard/united-states-of-america-usa/red-sea-aggressor-ii/",
             "nights": 7,
             "terms": [
-              "2 Itineraries to choose from: The Rocky & Zabargad Islands & Elba Reef",
-              "Booking Dates: Dec 27 - Jan 31, 2027",
-              "Starting at $899 - Mar 06 - Jul 17, 2027",
-              "The 'starting at' price is based on deluxe accommodations Single supplement (private stateroom) double the above price.",
-              "Specials are not retroactive.Money-saving discounts, other promotions, and the non-diver rate do not apply.",
-              "The specials do not apply to group reservations."
+              "Specials are not retroactive. Specials are subject to change without notice.Money-saving discounts, other promotions, and the non-diver rate do not apply.",
+              "The below specials do not apply to group reservations, unless stated otherwise.",
+              "Booking Dates: Dec 26 - Jan 31, 2027",
+              "Travel Dates: Apr 24 - May 01 | May 01 - May 08 | May 08 - May 15 | May 22 - May 29 | May 29 - Jun 05 | Jun 05 - Jun 12 | Jun 19 - Jun 26 | Jun 26 - Jul 03 | Jul 03 - Jul 10, 2027",
+              "The 'starting at' price is based on deluxe accommodations",
+              "Single supplement (private stateroom) double the above price."
             ]
           },
           "after": {
+            "boat": "red-sea-aggressor-ii",
+            "boat_name": "Red Sea Aggressor II",
+            "title": "Starting at $1349",
+            "kind": "Fixed amount",
+            "value": 1411.0,
+            "price": 1274,
+            "was": 2607,
+            "quoted": 1349.0,
+            "quoted_was": 2760.0,
+            "currency": "USD",
+            "start": "2027-05-29",
+            "end": "2027-06-05",
+            "url": "https://travel.padi.com/liveaboard/united-states-of-america-usa/red-sea-aggressor-ii/",
+            "nights": 7,
+            "terms": [
+              "Specials are not retroactive. Specials are subject to change without notice.Money-saving discounts, other promotions, and the non-diver rate do not apply.",
+              "The below specials do not apply to group reservations, unless stated otherwise.",
+              "Booking Dates: Dec 26 - Jan 31, 2027",
+              "Travel Dates: Apr 24 - May 01 | May 01 - May 08 | May 08 - May 15 | May 22 - May 29 | May 29 - Jun 05 | Jun 05 - Jun 12 | Jun 19 - Jun 26 | Jun 26 - Jul 03 | Jul 03 - Jul 10, 2027",
+              "The 'starting at' price is based on deluxe accommodations",
+              "Single supplement (private stateroom) double the above price."
+            ]
+          }
+        },
+        {
+          "moved": [
+            "sailing"
+          ],
+          "before": {
+            "boat": "red-sea-aggressor-iv",
+            "boat_name": "Red Sea Aggressor IV",
+            "title": "Starting at $999",
+            "kind": "Fixed amount",
+            "value": 1700.0,
+            "price": 944,
+            "was": 2550,
+            "quoted": 999.0,
+            "quoted_was": 2699.0,
+            "currency": "USD",
+            "start": "2027-05-29",
+            "end": "2027-06-05",
+            "url": "https://travel.padi.com/liveaboard/united-states-of-america-usa/red-sea-aggressor-iv/",
+            "nights": 7,
+            "terms": [
+              "Booking Dates: Dec 27 - Jan 31, 2026",
+              "Starting at $999 - Mar 06 - Jul 10, 2027",
+              "* Special is not retroactive.",
+              "*No other promotions or money saving specials apply.",
+              "* The 'starting at' price is based on deluxe accommodations",
+              "* Single supplement (private stateroom) double the above price for deluxe acc"
+            ]
+          },
+          "after": {
+            "boat": "red-sea-aggressor-iv",
+            "boat_name": "Red Sea Aggressor IV",
+            "title": "Starting at $999",
+            "kind": "Fixed amount",
+            "value": 1700.0,
+            "price": 944,
+            "was": 2550,
+            "quoted": 999.0,
+            "quoted_was": 2699.0,
+            "currency": "USD",
+            "start": "2027-06-26",
+            "end": "2027-07-03",
+            "url": "https://travel.padi.com/liveaboard/united-states-of-america-usa/red-sea-aggressor-iv/",
+            "nights": 7,
+            "terms": [
+              "Booking Dates: Dec 27 - Jan 31, 2026",
+              "Starting at $999 - Mar 06 - Jul 10, 2027",
+              "* Special is not retroactive.",
+              "*No other promotions or money saving specials apply.",
+              "* The 'starting at' price is based on deluxe accommodations",
+              "* Single supplement (private stateroom) double the above price for deluxe acc"
+            ]
+          }
+        },
+        {
+          "moved": [
+            "sailing"
+          ],
+          "before": {
             "boat": "red-sea-aggressor-v",
             "boat_name": "Red Sea Aggressor V",
             "title": "Starting at $899",
@@ -333301,11 +333430,34 @@
               "Specials are not retroactive.Money-saving discounts, other promotions, and the non-diver rate do not apply.",
               "The specials do not apply to group reservations."
             ]
+          },
+          "after": {
+            "boat": "red-sea-aggressor-v",
+            "boat_name": "Red Sea Aggressor V",
+            "title": "Starting at $899",
+            "kind": "Fixed amount",
+            "value": 1900.0,
+            "price": 849,
+            "was": 2644,
+            "quoted": 899.0,
+            "quoted_was": 2799.0,
+            "currency": "USD",
+            "start": "2027-06-19",
+            "end": "2027-06-26",
+            "url": "https://travel.padi.com/liveaboard/united-states-of-america-usa/red-sea-aggressor-v/",
+            "nights": 7,
+            "terms": [
+              "2 Itineraries to choose from: The Rocky & Zabargad Islands & Elba Reef",
+              "Booking Dates: Dec 27 - Jan 31, 2027",
+              "Starting at $899 - Mar 06 - Jul 17, 2027",
+              "The 'starting at' price is based on deluxe accommodations Single supplement (private stateroom) double the above price.",
+              "Specials are not retroactive.Money-saving discounts, other promotions, and the non-diver rate do not apply.",
+              "The specials do not apply to group reservations."
+            ]
           }
         }
       ],
       "names": {
-        "all-star-red-sea": "All Star Scuba Scene",
         "blue-horizon": "Blue Horizon",
         "blue-melody": "Blue Melody",
         "carlton": "Carlton",
@@ -333314,8 +333466,7 @@
         "grand-discovery": "Grand Discovery",
         "red-sea-aggressor-ii": "Red Sea Aggressor II",
         "red-sea-aggressor-iv": "Red Sea Aggressor IV",
-        "red-sea-aggressor-v": "Red Sea Aggressor V",
-        "serenity": "Serenity"
+        "red-sea-aggressor-v": "Red Sea Aggressor V"
       }
     },
     "on_sale": {
